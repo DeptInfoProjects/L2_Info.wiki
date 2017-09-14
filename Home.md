@@ -22,8 +22,8 @@ Tous les '''mercredi''' de 15h00 a 16h00 à mon bureau (Dept. Informatique, sous
 
 |      Matiere      |      ECTS    |      C      |      TD     |     TP      |     Opt    |     Resp    |    Eval    | 
 |-------------------|:------------:|:-----------:|:-----------:|:-----------:|:----------:|-------------|------------|
-| [[http://www.i3s.unice.fr/%7Etettaman/Classes/AlgoProgObjet/|Algo.-prog. objet Python]] | 6 || 18h || 18h || 18h || N || A. Tettamanzi [[mailto:Andrea.TETTAMANZI@unice.fr|email]] || 1 TDN (25%), 1 TPN (25%), 1 CT (50%) ||
-|| Anglais || 2 ||  || 24h || || N || Deborah Bridle [[mailto:Deborah.BRIDLE@unice.fr|email]] || 1 CT (100%) ||
+| [Algo.-prog. objet Python](http://www.i3s.unice.fr/~tettaman/Classes/AlgoProgObjet/)  | 18h | 18h | 18h | N | A. Tettamanzi [email](mailto:Andrea.TETTAMANZI@unice.fr) | 1 TDN (25%), 1 TPN (25%), 1 CT (50%) |
+| Anglais | 2 |  | 24h | | N | Deborah Bridle [[mailto:Deborah.BRIDLE@unice.fr|email]] | 1 CT (100%) |
 || [[http://www.i3s.unice.fr/%7Eedemaria/enseignement.html|Bases de Données]] || 6 || 18h || 9h || 27h || N || E. De Maria [[mailto:elisabetta.de_maria@inria.fr|email]] || 2 CC (2x 20%), 1 TPN (10 %), 1 Part (10%), 1 CT (40%) ||
 || [[http://deptinfo.unice.fr/%7ejulia/OFI/|Outils Formels pour l'Informatique]] || 6 || 18h || 36h ||  ||  N  || Sandrine Julia [[mailto:Sandrine.Julia@unice.fr|email]] || CC1 (30%), CC2 (20%), CT (50%) ||
 || Statistiques || 4 || 18h || 18h || || N || Roland DIEL [[mailto:Roland.DIEL@unice.fr|email]] || 2 CC (2 x 30%), 1 CT (40%) || 
