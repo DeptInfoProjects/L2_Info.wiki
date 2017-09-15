@@ -2,7 +2,7 @@
 
 # Groupes de TD
 
-%red%ATTENTION%% LPour faire de la place dans le groupe TD1 aux etudiants d'autres filières, les étudiants du TD1 dont le nom est suivi de '''(v:2)''' doivent assister au TD du vendredi avec le TD2 au lieu du TD1. 
+**ATTENTION** LPour faire de la place dans le groupe TD1 aux etudiants d'autres filières, les étudiants du TD1 dont le nom est suivi de *(v:2)* doivent assister au TD du vendredi avec le TD2 au lieu du TD1. 
 
 ## TD1
 * ADAM Jean-Rémy
