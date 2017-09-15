@@ -45,21 +45,20 @@ Informations Supplémentaires concernant les options:
 
 ## Unités d'enseignement du Semestre 4
 
-|| border=1 width=100%
-|| Matiere || ECTS || C || TD || TP || Opt || Resp || Eval || 
-|| Algorithmique I                   || 4 || 20h || 20h || || N || Emmanuel Kounalis ([email](mailto:kounalis@unice.fr)) || 40% CC, 60% CT ||
-|| Introduction à la programmation C || 4 || 14h || ||26h  || N || Jean-Charles Régin ([email](mailto:Jean-Charles.REGIN@unice.fr)) || 40% TP, 30% CC, 30% CT ||
-|| Probabilités pour l'informatique  || 6 || 20h || 40h || || N || Dieter Mitche || 2 x 30% CC, 40% CT ||
-|| [Systèmes d'exploitation](Enseignements.SystemesDExploitation16) || 4 || 18h || 9h || 9h || N || Olivier Dalle ([email](mailto:olivier.dalle@unice.fr)) || 10% CC (QCM), 40% proj, 50% CT||
-|| Projet scientifique informatique  || 4 || 6h ||  || 34h || N || Philippe Collard ([email](mailto:Philippe.Collard@unice.fr)) || 30% pre-sout, 40% rapport, 30 sout ||
-|| Anglais                           || 2 || || 24h || || N || Kristen GUNDERSON [email](mailto:Kristen.GUNDERSON@unice.fr) || 50% CC, 50% CT ||
-||  Introduction à l'Intelligence Artificielle (option) || 4 || 18h ||  || 18h || O || Philippe Collard || 30% CC, 30% proj, 40% CT||
-||  Programmation Web Avancée coté client (option) || 4 || 18h ||  || 18h || O || Andréa Tettamanzi [email](mailto:Andrea.TETTAMANZI@unice.fr) || 25% CC, 25% proj, 50% CT||
-||  Simulation et Modèles Discrets (option) || 4 || 18h || || 18h || O || Olivier Dalle [email](mailto:Olivier.Dalle@unice.fr) || 2 x 20% TP note, 60% CT ||
+| Matiere | ECTS | C | TD | TP | Opt | Resp | Eval | 
+| Algorithmique I                   | 4 | 20h | 20h | | N | Emmanuel Kounalis ([email](mailto:kounalis@unice.fr)) | 40% CC, 60% CT |
+| Introduction à la programmation C | 4 | 14h | |26h  | N | Jean-Charles Régin ([email](mailto:Jean-Charles.REGIN@unice.fr)) | 40% TP, 30% CC, 30% CT |
+| Probabilités pour l'informatique  | 6 | 20h | 40h | | N | Dieter Mitche | 2 x 30% CC, 40% CT |
+| [Systèmes d'exploitation](Enseignements.SystemesDExploitation16) | 4 | 18h | 9h | 9h | N | Olivier Dalle ([email](mailto:olivier.dalle@unice.fr)) | 10% CC (QCM), 40% proj, 50% CT|
+| Projet scientifique informatique  | 4 | 6h |  | 34h | N | Philippe Collard ([email](mailto:Philippe.Collard@unice.fr)) | 30% pre-sout, 40% rapport, 30 sout |
+| Anglais                           | 2 | | 24h | | N | Kristen GUNDERSON [email](mailto:Kristen.GUNDERSON@unice.fr) | 50% CC, 50% CT |
+|  Introduction à l'Intelligence Artificielle (option) | 4 | 18h |  | 18h | O | Philippe Collard | 30% CC, 30% proj, 40% CT|
+|  Programmation Web Avancée coté client (option) | 4 | 18h |  | 18h | O | Andréa Tettamanzi [email](mailto:Andrea.TETTAMANZI@unice.fr) | 25% CC, 25% proj, 50% CT|
+|  Simulation et Modèles Discrets (option) | 4 | 18h | | 18h | O | Olivier Dalle [email](mailto:Olivier.Dalle@unice.fr) | 2 x 20% TP note, 60% CT |
 
 
-!!! Autres sources d'information:
-* [ La page formation sur le site unice](http://formations.unice.fr/formation-initiale/sli12120)
+## Autres sources d'information:
+* [La page formation sur le site unice](http://formations.unice.fr/formation-initiale/sli12120)
 * [La page de la première année](http://deptinfo.unice.fr/~stouati/L1I/)
 * [La page de coordination de la L2 info avant 2014](http://www.i3s.unice.fr/~tettaman/Classes/L2I/index.html)
 * [La page de la 3e année de licence informatique](http://deptinfo.unice.fr/L3I/)
@@ -67,34 +66,29 @@ Informations Supplémentaires concernant les options:
 
 
 
-!! Agenda / Emploi du temps
+# Agenda / Emploi du temps
 
-!!! Premier semestre
+## Premier semestre
 
-* [ Version 6 du 13/09 (PDF)](http://deptinfo.unice.fr/~dalle/L2I/EDT/2017/S3/EDT_L2I_S3_2017.pdf)
+* [Version 6 du 13/09 (PDF)](http://deptinfo.unice.fr/~dalle/L2I/EDT/2017/S3/EDT_L2I_S3_2017.pdf)
 
-!! Composition des groupes
+# Composition des groupes
 
 
-!!! Premier semestre
+## Premier semestre
 
 * [Composition des Groupes](CompositionGroupes17)
 
 
 
-!!! Second semestre
+## Second semestre
 
 
 
-!! Infos diverses
+# Infos diverses
 
 * [Copie des transparents de la réunion de rentrée (PDF)](http://deptinfo.unice.fr/~dalle/L2I/COORD/2017/Prerentree_2017-18.pdf )
 
-
->>comment<<
-
-* Les enseignements de la L2 info suivent [le calendrier pédagogique de l'UFR sciences](Attach:Enseignements/Calendrier2016-2017-sciences.pdf).
->><<
 
 Vous trouverez les informations suivantes en suivant ce lien [[http://unice.fr/faculte-des-sciences/scolarite/inscription-administrative]]
 * Les pré rentrées
@@ -105,3 +99,4 @@ Vous trouverez les informations suivantes en suivant ce lien [[http://unice.fr/f
 Autres infos:
 
 * Le réglement de l'UFR Sciences concernant les modalités de contrôle des connaissances est disponible [sur cette page](http://unice.fr/faculte-des-sciences/scolarite/controle-des-connaissances)
+
