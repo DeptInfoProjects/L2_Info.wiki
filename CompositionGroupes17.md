@@ -5,40 +5,6 @@
 * [TD1](TD1_S3_2017)
 * [TD2](TD2_S3_2017)
 
-**ATTENTION** LPour faire de la place dans le groupe TD1 aux etudiants d'autres filières, les étudiants du TD1 dont le nom est suivi de *(v:2)* doivent assister au TD du vendredi avec le TD2 au lieu du TD1. 
-
-## TD1
-* ADAM Jean-Rémy
-* ALESSANDRO Kévin
-* ARBONA Arnaud (v:2)
-* BADACHE SAAD
-* BELLET Maxime
-* BEN ABDELJELIL Hassan
-* BEY OSMAN Najib
-* BOUREK KAMEL
-* BUTTÉ Hugo
-* CAILLAT-GRENIER Geoffroy
-* CARDINI Yannick
-* COUNILLE Alexandra
-* DENOS Alexandre
-* DIALLO Abdourahmane 
-* DONNADIEU tom
-* FERRIOL Julien
-* GENTIL Florian
-* HALLACI Sabri
-* JRAD Yassine
-* LE-QUINTREC Théo (v:2)
-* MANCHEZ Bryan
-* MILLIER Maxime
-* MUNIER Rémy
-* NANG Senfin
-* PETROU Kyriakos
-* PREVOT Maxime
-* SAMAK Maxime (v:2)
-* TOPRAK Erdal
-* TRACOL Théo
-* ZHANG Noé (v:2)
-* ZIMMER Nicolas
 
 ## TD2
 
