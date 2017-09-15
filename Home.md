@@ -9,7 +9,7 @@ NB: Cette page s'affiche de facon plus conviviale en utilisant ce [_userscript_]
 
 ## Contact par email
 
-* Pour me contacter, les etudiants doivent '''Impérativement''' utiliser leur compte mail à l'université.
+* Pour me contacter, les etudiants doivent **Impérativement** utiliser leur compte mail à l'université.
 * Adresse à utiliser pour me joindre: *impérativement mon adresse @unice.fr* (de la forme Prenom.NOM@unice.fr)
 
 
