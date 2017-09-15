@@ -22,13 +22,3 @@
 
 
 
-
-
-## Signaux et Systèmes
-
-* ALLARD	Jonathan
-* BOUREK	KAMEL
-* DA SILVA NEVES	Florentino
-* DONNADIEU	tom
-* TURCHI	THOMAS
-* ZACCARIA	Arthur
