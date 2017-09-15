@@ -15,7 +15,7 @@ NB: Cette page s'affiche de facon plus conviviale en utilisant ce [_userscript_]
 
 ## Permanence pédagogique (premier semestre)
 
-Tous les '''mercredi''' de 15h00 a 16h00 à mon bureau (Dept. Informatique, sous-amphi Physique, campus Valrose).
+Tous les mercredi de 15h00 a 16h00 à mon bureau (Dept. Informatique, sous-amphi Physique, campus Valrose).
 
 
 
