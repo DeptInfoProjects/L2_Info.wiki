@@ -15,31 +15,11 @@
 
 # Options
 
-## Calcul Symbolique
+* [Calcul Symbolique](CSYM_S3_2017)
+* [Programmation Fonctionnelle Avancée](PFA_S3_2017)
+* [Signaux et Systèmes](SIG_S3_2017)
 
-* ARBONA	Arnaud
-* BEN ABDELJELIL	Hassan
-* BEY OSMAN	Najib
-* BUTTÉ	Hugo
-* CAILLAT-GRENIER	Geoffroy
-* COUNILLE	Alexandra
-* DIALLO	Abdourahmane 
-* DOUTREMEPUICH	Tom (*)
-* FERRIOL	Julien
-* GENTIL	Florian
-* HALLACI Sabri (*)
-* JRAD Yassine
-* MANCHEZ	Bryan
-* MILLIER	Maxime
-* MUNIER	Rémy
-* NANG	Senfin (*)
-* PETROU	Kyriakos
-* PREVOT	Maxime
-* SAMAK	Maxime
-* TOPRAK	Erdal
-* TRACOL	Théo
 
-(*) Etudiants inscrits dans le groupe de TP MI a 13h15 au lieu de 15h00.
 
 
 ## Programmation Fonctionnelle Avancée
