@@ -26,14 +26,13 @@ Tous les '''mercredi''' de 15h00 a 16h00 à mon bureau (Dept. Informatique, sous
 |-------------------|:------------:|:-----------:|:-----------:|:-----------:|:----------:|-------------|------------|
 | [Algo.-prog. objet Python](http://www.i3s.unice.fr/~tettaman/Classes/AlgoProgObjet/)  | 18h | 18h | 18h | N | A. Tettamanzi [email](mailto:Andrea.TETTAMANZI@unice.fr) | 1 TDN (25%), 1 TPN (25%), 1 CT (50%) |
 | Anglais | 2 |  | 24h | | N | Deborah Bridle [email](mailto:Deborah.BRIDLE@unice.fr) | 1 CT (100%) |
-|| [[http://www.i3s.unice.fr/%7Eedemaria/enseignement.html|Bases de Données]] || 6 || 18h || 9h || 27h || N || E. De Maria [[mailto:elisabetta.de_maria@inria.fr|email]] || 2 CC (2x 20%), 1 TPN (10 %), 1 Part (10%), 1 CT (40%) ||
-|| [[http://deptinfo.unice.fr/%7ejulia/OFI/|Outils Formels pour l'Informatique]] || 6 || 18h || 36h ||  ||  N  || Sandrine Julia [[mailto:Sandrine.Julia@unice.fr|email]] || CC1 (30%), CC2 (20%), CT (50%) ||
-|| Statistiques || 4 || 18h || 18h || || N || Roland DIEL [[mailto:Roland.DIEL@unice.fr|email]] || 2 CC (2 x 30%), 1 CT (40%) || 
-|| [[http://www.i3s.unice.fr/%7Efedou/wwwUnice/Calcul_symbolique.html|Calcul Symbolique]] || 4 || 18h || || 18h || O || Bruno Martin [[mailto:Bruno.Martin@unice.fr|email]] || 1 CC (33%), 1 CT (33%), 1 part (33%) ||
-|| [[http://deptinfo.unice.fr/%7Eroy/PF2/pf2.html|Prog. Fonctionnelle Avancée]] (1) || 4 || 18h || || 18h || O || Etienne Lozes [[mailto:etienne.lozes@unice.fr|email]] || 1 proj (50%), 1 CT (50%) ||
-|| [[http://nice.auto.free.fr/L2-SignauxSystemes.html|Signaux et Systèmes]] || 4 || 18h || || 18h || O || Jean-Pierre Folcher [[mailto:Jean-Pierre.FOLCHER@unice.fr | email]] || 1 CT (100%)  ||
-|| Mémoire et Architecture des Processeurs (MAM) (3) || 4 || 18h || 18h || || O || Francois Verdier [[mailto:francois.verdier@unice.fr|email]] ||   ||
-
+| [[http://www.i3s.unice.fr/%7Eedemaria/enseignement.html|Bases de Données]] | 6 | 18h | 9h | 27h | N | E. De Maria [[mailto:elisabetta.de_maria@inria.fr|email]] | 2 CC (2x 20%), 1 TPN (10 %), 1 Part (10%), 1 CT (40%) |
+| [[http://deptinfo.unice.fr/%7ejulia/OFI/|Outils Formels pour l'Informatique]] | 6 | 18h | 36h |  |  N  | Sandrine Julia [[mailto:Sandrine.Julia@unice.fr|email]] | CC1 (30%), CC2 (20%), CT (50%) |
+| Statistiques | 4 | 18h | 18h | | N | Roland DIEL [[mailto:Roland.DIEL@unice.fr|email]] | 2 CC (2 x 30%), 1 CT (40%) | 
+| [[http://www.i3s.unice.fr/%7Efedou/wwwUnice/Calcul_symbolique.html|Calcul Symbolique]] | 4 | 18h | | 18h | O | Bruno Martin [[mailto:Bruno.Martin@unice.fr|email]] | 1 CC (33%), 1 CT (33%), 1 part (33%) |
+| [[http://deptinfo.unice.fr/%7Eroy/PF2/pf2.html|Prog. Fonctionnelle Avancée]] (1) | 4 | 18h | | 18h | O | Etienne Lozes [[mailto:etienne.lozes@unice.fr|email]] | 1 proj (50%), 1 CT (50%) |
+| [[http://nice.auto.free.fr/L2-SignauxSystemes.html|Signaux et Systèmes]] | 4 | 18h | | 18h | O | Jean-Pierre Folcher [[mailto:Jean-Pierre.FOLCHER@unice.fr | email]] | 1 CT (100%)  |
+| Mémoire et Architecture des Processeurs (MAM) (3) | 4 | 18h | 18h | | O | Francois Verdier [[mailto:francois.verdier@unice.fr|email]] |   |
 
 
 
