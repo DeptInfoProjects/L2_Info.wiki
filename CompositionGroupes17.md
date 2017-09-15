@@ -12,29 +12,6 @@
 * [TPC](TPC_S3_2017)
 
 
-
-## TPB 
-* ADAM Jean-Rémy
-* ALESSANDRO Kévin
-* BADACHE SAAD
-* BELLET Maxime
-* BOUREK KAMEL
-* CARDINI Yannick
-* DENOS Alexandre
-* DONNADIEU tom
-* JULIEN Raphaël
-* LE-QUINTREC Théo
-* MARIN Céline
-* MEKOUAR YOUSSEF
-* PHIPPS Shaun
-* REGIN Florian
-* REY Thomas
-* SAMSON Derek
-* SOW Thierno 
-* TURCHI THOMAS
-* ZACCARIA Arthur
-* ZHANG Noé
-
 ## TPC
 
 * ALLARD Jonathan
