@@ -12,27 +12,6 @@
 * [TPC](TPC_S3_2017)
 
 
-## TPC
-
-* ALLARD Jonathan
-* BAH Mamadou cellou
-* BENTELLIS Amine
-* BRETONNIERE Emeric
-* CHEVRIER Léo
-* DA SILVA NEVES Florentino
-* DAVENNE quentin
-* DOUTREMEPUICH Tom
-* GOMES SILVA Filipe
-* JANKEE Mikhael
-* LELIEVRE Ronan
-* MACCHINI David
-* MASCLET Morgan
-* NERSISSIAN Tigran
-* ROMDHANE Mohamed-Amine
-* RUBIO MORAES Alessandro
-* SOUMRANY MAXIME
-* TAO Zhaopeng
-* YACOUB Rémi
 
 # Options
 
