@@ -1,4 +1,5 @@
-Welcome to the L2_Info wiki!
+**Welcome to the L2_Info wiki!**
+Page maintenue par Olivier DALLE
 
 # Consignes / A lire d'abord
 
@@ -6,7 +7,7 @@ Welcome to the L2_Info wiki!
 ## Contact par email
 
 * Pour me contacter, les etudiants doivent '''Impérativement''' utiliser leur compte mail à l'université.
-* Adresse à utiliser pour me joindre: %red%impérativement mon adresse @unice.fr%% (voir en haut à droite de cette page)
+* Adresse à utiliser pour me joindre: *impérativement mon adresse @unice.fr* (de la forme Prenom.NOM@unice.fr)
 
 
 ## Permanence pédagogique (premier semestre)
