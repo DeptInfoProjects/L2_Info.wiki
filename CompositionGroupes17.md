@@ -5,34 +5,13 @@
 * [TD1](TD1_S3_2017)
 * [TD2](TD2_S3_2017)
 
-
-
-
 # Groupes de TP
 
-## TPA
+* [TPA](TPA_S3_2017)
+* [TPB](TPB_S3_2017)
+* [TPC](TPC_S3_2017)
 
-* ARBONA Arnaud
-* BEN ABDELJELIL Hassan
-* BEY OSMAN Najib
-* BUTTÉ Hugo
-* CAILLAT-GRENIER Geoffroy
-* COUNILLE Alexandra
-* DIALLO Abdourahmane 
-* FERRIOL Julien
-* GENTIL Florian
-* HALLACI Sabri
-* JRAD Yassine
-* MANCHEZ Bryan
-* MILLIER Maxime
-* MUNIER Rémy
-* NANG Senfin
-* PETROU Kyriakos
-* PREVOT Maxime
-* SAMAK Maxime
-* TOPRAK Erdal
-* TRACOL Théo
-* ZIMMER Nicolas
+
 
 ## TPB 
 * ADAM Jean-Rémy
