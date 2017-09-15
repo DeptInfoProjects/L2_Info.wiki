@@ -1,6 +1,6 @@
 **Welcome to the L2_Info wiki!**
 
-_Page maintenue par Olivier DALLE_ [email](Olivier.DALLE@unice.fr)
+_Page maintenue par [Olivier DALLE](mailto:Olivier.DALLE@unice.fr)_
 
 # Consignes / A lire d'abord
 
