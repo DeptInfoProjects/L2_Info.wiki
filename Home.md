@@ -44,8 +44,8 @@ Informations Supplémentaires concernant les options:
 
 
 ## Unités d'enseignement du Semestre 4
-
-| Matiere | ECTS | C | TD | TP | Opt | Resp | Eval | 
+|      Matiere      |      ECTS    |      C      |      TD     |     TP      |     Opt    |     Resp    |    Eval    | 
+|-------------------|:------------:|:-----------:|:-----------:|:-----------:|:----------:|-------------|------------|
 | Algorithmique I                   | 4 | 20h | 20h | | N | Emmanuel Kounalis ([email](mailto:kounalis@unice.fr)) | 40% CC, 60% CT |
 | Introduction à la programmation C | 4 | 14h | |26h  | N | Jean-Charles Régin ([email](mailto:Jean-Charles.REGIN@unice.fr)) | 40% TP, 30% CC, 30% CT |
 | Probabilités pour l'informatique  | 6 | 20h | 40h | | N | Dieter Mitche | 2 x 30% CC, 40% CT |
