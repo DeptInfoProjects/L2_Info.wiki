@@ -6,37 +6,6 @@
 * [TD2](TD2_S3_2017)
 
 
-## TD2
-
-* ALLARD Jonathan
-* BAH Mamadou cellou
-* BENTELLIS Amine
-* BRETONNIERE Emeric
-* CHEVRIER Léo
-* DA SILVA NEVES Florentino
-* DAVENNE quentin
-* DOUTREMEPUICH Tom
-* GOMES SILVA Filipe
-* JANKEE Mikhael
-* JULIEN Raphaël
-* LELIEVRE Ronan
-* MACCHINI David
-* MARIN Céline
-* MASCLET Morgan
-* MEKOUAR YOUSSEF
-* NERSISSIAN Tigran
-* PHIPPS Shaun
-* REGIN Florian
-* REY Thomas
-* ROMDHANE Mohamed-Amine
-* RUBIO MORAES Alessandro
-* SAMSON Derek
-* SOUMRANY MAXIME
-* SOW Thierno 
-* TAO Zhaopeng
-* TURCHI THOMAS
-* YACOUB Rémi
-* ZACCARIA Arthur
 
 
 # Groupes de TP
