@@ -31,7 +31,7 @@ Tous les mercredi de 15h00 a 16h00 à mon bureau (Dept. Informatique, sous-amphi
 | [Bases de Données](http://www.i3s.unice.fr/~edemaria/enseignement.html) | 6 | 18h | 9h | 27h | N | E. De Maria [email](mailto:elisabetta.de_maria@inria.fr) | 2 CC (2x 20%), 1 TPN (10 %), 1 Part (10%), 1 CT (40%) |
 | [Outils Formels pour l'Informatique](http://deptinfo.unice.fr/%7ejulia/OFI/) | 6 | 18h | 36h |  |  N  | Sandrine Julia [email](mailto:Sandrine.Julia@unice.fr) | CC1 (30%), CC2 (20%), CT (50%) |
 | Statistiques | 4 | 18h | 18h | | N | Roland DIEL [email](mailto:Roland.DIEL@unice.fr) | 2 CC (2 x 30%), 1 CT (40%) | 
-| [Calcul Symbolique](http://www.i3s.unice.fr/%7Efedou/wwwUnice/Calcul_symbolique.html) | 4 | 18h | | 18h | O | Bruno Martin [email](mailto:Bruno.Martin@unice.fr) | 1 CC (33%), 1 CT (33%), 1 part (33%) |
+| [Calcul Symbolique](http://deptinfo.unice.fr/~bmartin/CS.html) | 4 | 18h | | 18h | O | Bruno Martin [email](mailto:Bruno.Martin@unice.fr) | 1 CC (33%), 1 CT (33%), 1 part (33%) |
 | [Prog. Fonctionnelle Avancée](http://deptinfo.unice.fr/%7Eroy/PF2/pf2.html) (1) | 4 | 18h | | 18h | O | Etienne Lozes [email](mailto:etienne.lozes@unice.fr) | 1 proj (50%), 1 CT (50%) |
 | [Signaux et Systèmes](http://nice.auto.free.fr/L2-SignauxSystemes.html) | 4 | 18h | | 18h | O | Jean-Pierre Folcher [ email](mailto:Jean-Pierre.FOLCHER@unice.fr ) | 1 CT (100%)  |
 | Mémoire et Architecture des Processeurs (MAM) (3) | 4 | 18h | 18h | | O | Francois Verdier [email](mailto:francois.verdier@unice.fr) |   |
