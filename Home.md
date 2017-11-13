@@ -4,6 +4,12 @@ _Page maintenue par [Olivier DALLE](mailto:Olivier.DALLE@unice.fr) (@odalle)_
 
 NB: Cette page s'affiche de facon plus conviviale en utilisant ce [_userscript_](https://github.com/Mottie/GitHub-userscripts/wiki/GitHub-toggle-wiki-sidebar) qui installe un bouton pour cacher la barre latérale. (Cette [page](https://github.com/OpenUserJs/OpenUserJS.org/wiki/Userscript-beginners-HOWTO) explique comment installer un _userscript_ suir votre navigateur).
 
+# Dernières nouvelles
+
+* Signaux et systèmes, mardi 14/11 : TP en salle salle P529 (anciennement P.3.4)  située au deuxième étage du bâtiment 'Physique TP' repéré par la lettre J [sur le plan](http://unice.fr/faculte-des-sciences/contenus-riches/documents-telechargeables/dossier-de-stockage/VALROSE.pdf)
+ 
+
+
 # Consignes / A lire d'abord
 
 
