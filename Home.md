@@ -6,7 +6,8 @@ NB: Cette page s'affiche de facon plus conviviale en utilisant ce [_userscript_]
 
 # Dernières nouvelles
 
-* Signaux et systèmes, mardi 14/11 : TP en salle salle P529 (anciennement P.3.4)  située au deuxième étage du bâtiment 'Physique TP' repéré par la lettre J [sur le plan](http://unice.fr/faculte-des-sciences/contenus-riches/documents-telechargeables/dossier-de-stockage/VALROSE.pdf)
+* Reprise des cours du semestre 4: Lundi 15 janvier.
+* Affichage de l'emploi du temps et publication du sondage de choix d'option: à partir du 10 janvier.
  
 
 
