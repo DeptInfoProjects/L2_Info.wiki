@@ -8,7 +8,7 @@ NB: Cette page s'affiche de facon plus conviviale en utilisant ce [_userscript_]
 
 * Reprise des cours du semestre 4: Lundi 15 janvier.
 * Affichage de l'emploi du temps et publication du sondage de choix d'option: à partir du 10 janvier.
- 
+* Début des cours d'anglais : semaine du 29/01
 
 
 # Consignes / A lire d'abord
