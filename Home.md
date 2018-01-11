@@ -6,6 +6,7 @@ NB: Cette page s'affiche de facon plus conviviale en utilisant ce [_userscript_]
 
 # Dernières nouvelles
 
+* [Emploi du temps du second semestre](http://deptinfo.unice.fr/~dalle/L2I/EDT/2017/S3/EDT_L2I_S4_2017.pdf)
 * Option Prog Web Avancée (A. Tettamanzi) : début des cours la semaine du 22/01
 * Réunion d'information, choix des options: lundi 15/01 a 9h45. Salle à préciser.
 * Reprise des cours du semestre 4: Lundi 15 janvier.
@@ -80,6 +81,10 @@ Informations Supplémentaires concernant les options:
 ## Premier semestre
 
 * [Version 6 du 13/09 (PDF)](http://deptinfo.unice.fr/~dalle/L2I/EDT/2017/S3/EDT_L2I_S3_2017.pdf)
+
+## Second semestre
+
+* [Version 5 du 09/01 (PDF)](http://deptinfo.unice.fr/~dalle/L2I/EDT/2017/S3/EDT_L2I_S4_2017.pdf)
 
 # Composition des groupes
 
