@@ -8,7 +8,7 @@ NB: Cette page s'affiche de facon plus conviviale en utilisant ce [_userscript_]
 * Formulaire obligatoire à remplir par tous les étudiants: [Fiche Pédagogique du Semestre 4](https://docs.google.com/forms/d/e/1FAIpQLScQCX_yMScOcq955w1YQvBLDDlzuiN4i-58eFDO_JBBvHh22w/viewform?c=0&w=1&usp=mail_form_link)
 * [Emploi du temps du second semestre](http://deptinfo.unice.fr/~dalle/L2I/EDT/2017/S4/EDT_L2I_S4_2017.pdf)
 * Option Prog Web Avancée (A. Tettamanzi) : début des cours la semaine du 22/01
-* Réunion d'information, choix des options: lundi 15/01 a 9h45. Salle à préciser.
+* Réunion d'information, choix des options: lundi 15/01 a 9h45. Salle: Amphi de Maths
 * Reprise des cours du semestre 4: Lundi 15 janvier.
 * Affichage de l'emploi du temps et publication du sondage de choix d'option: à partir du 10 janvier.
 * Début des cours d'anglais : semaine du 29/01
