@@ -5,6 +5,7 @@ _Page maintenue par [Olivier DALLE](mailto:Olivier.DALLE@unice.fr) (@odalle)_
 NB: Cette page s'affiche de facon plus conviviale en utilisant ce [_userscript_](https://github.com/Mottie/GitHub-userscripts/wiki/GitHub-toggle-wiki-sidebar) qui installe un bouton pour cacher la barre latérale. (Cette [page](https://github.com/OpenUserJs/OpenUserJS.org/wiki/Userscript-beginners-HOWTO) explique comment installer un _userscript_ suir votre navigateur).
 
 # Dernières nouvelles
+* La composition provisoire des groupes de TD [est affichée ici](CompositionGroupes17)
 * [Formulaire de Choix des Options du Semestre 4](https://docs.google.com/forms/d/e/1FAIpQLSfrAUM-VLsNmFQ4L3QDwKAp5vCx_2OcC9Zv8eGGq6sb2nJ18Q/viewform?c=0&w=1&usp=mail_form_link). Date limite: mardi 16/01/18 a minuit.
 * Formulaire obligatoire à remplir par tous les étudiants: [Fiche Pédagogique du Semestre 4](https://docs.google.com/forms/d/e/1FAIpQLScQCX_yMScOcq955w1YQvBLDDlzuiN4i-58eFDO_JBBvHh22w/viewform?c=0&w=1&usp=mail_form_link)
 * [Emploi du temps du second semestre](http://deptinfo.unice.fr/~dalle/L2I/EDT/2017/S4/EDT_L2I_S4_2017.pdf)
