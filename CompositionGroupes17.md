@@ -1,5 +1,5 @@
 
-#Semestre 4
+# Semestre 4
 
 ## Groupes de TD
 
@@ -8,7 +8,7 @@
 
 
 
-#Semestre 3
+# Semestre 3
 ## Groupes de TD
 
 * [TD1](TD1_S3_2017)
