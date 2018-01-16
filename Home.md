@@ -5,6 +5,7 @@ _Page maintenue par [Olivier DALLE](mailto:Olivier.DALLE@unice.fr) (@odalle)_
 NB: Cette page s'affiche de facon plus conviviale en utilisant ce [_userscript_](https://github.com/Mottie/GitHub-userscripts/wiki/GitHub-toggle-wiki-sidebar) qui installe un bouton pour cacher la barre latérale. (Cette [page](https://github.com/OpenUserJs/OpenUserJS.org/wiki/Userscript-beginners-HOWTO) explique comment installer un _userscript_ sur votre navigateur).
 
 # Dernières nouvelles
+* La composition provisoire des groupes de TP [est affichée ici](CompositionGroupes17)
 * Les notes d'UEL du semestre 3 sont affichées sur la porte du RDC du departement informatique. Les étudiants sont priés de venir vérifier leur note et de me faire remonter PAR MAIL leurs éventuelles réclamations.
 * La composition provisoire des groupes de TD [est affichée ici](CompositionGroupes17)
 * [Formulaire de Choix des Options du Semestre 4](https://docs.google.com/forms/d/e/1FAIpQLSfrAUM-VLsNmFQ4L3QDwKAp5vCx_2OcC9Zv8eGGq6sb2nJ18Q/viewform?c=0&w=1&usp=mail_form_link). Date limite: mardi 16/01/18 a minuit.
