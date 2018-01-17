@@ -1,6 +1,6 @@
 **Welcome to the L2_Info wiki!**
 
-_Page maintenue par [Olivier DALLE](mailto:Olivier.DALLE@unice.fr) ([Son site Wiki](https://linfo.olivier-dalle.fr/))
+Page maintenue par [Olivier DALLE](mailto:Olivier.DALLE@unice.fr) ([Son site Wiki](https://linfo.olivier-dalle.fr/))
 
 NB: Cette page s'affiche de facon plus conviviale en utilisant ce [_userscript_](https://github.com/Mottie/GitHub-userscripts/wiki/GitHub-toggle-wiki-sidebar) qui installe un bouton pour cacher la barre latérale. (Cette [page](https://github.com/OpenUserJs/OpenUserJS.org/wiki/Userscript-beginners-HOWTO) explique comment installer un _userscript_ sur votre navigateur).
 
