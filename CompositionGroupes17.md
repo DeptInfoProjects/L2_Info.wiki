@@ -12,6 +12,11 @@
 * [TPB](TPB_S4_2017)
 * [TPC](TPC_S4_2017)
 
+## Groupes d'Options
+
+* [IA/Prologue](IA_S4_2017)
+* [Prog. Web Avancée](PWA_S4_2017)
+* [Simulation](SIM_S4_2017)
 
 ------
 
