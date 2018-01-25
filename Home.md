@@ -5,13 +5,14 @@ Page maintenue par [Olivier DALLE](mailto:Olivier.DALLE@unice.fr) ([Son site Wik
 NB: Cette page s'affiche de facon plus conviviale en utilisant ce [_userscript_](https://github.com/Mottie/GitHub-userscripts/wiki/GitHub-toggle-wiki-sidebar) qui installe un bouton pour cacher la barre latérale. (Cette [page](https://github.com/OpenUserJs/OpenUserJS.org/wiki/Userscript-beginners-HOWTO) explique comment installer un _userscript_ sur votre navigateur).
 
 # Dernières nouvelles
+* Nouvelle version de l'[Emploi du temps du second semestre](http://deptinfo.unice.fr/~dalle/L2I/EDT/2017/S4/EDT_L2I_S4_2017.pdf) : inversion des horaires de TD d'Algo le mercredi.
 * M. Tettamanzi est obligé de repousser une nouvelle fois le **début** de son option Prog Web Avancée: **jeudi 01/02/2017**
 * La composition des groupes d'Option [est affichée ici](CompositionGroupes17). Tous les choix prioritaires ont été satisfait!
 * La composition provisoire des groupes de TP [est affichée ici](CompositionGroupes17)
 * Les notes d'UEL du semestre 3 sont affichées sur la porte du RDC du departement informatique. Les étudiants sont priés de venir vérifier leur note et de me faire remonter PAR MAIL leurs éventuelles réclamations.
 * La composition provisoire des groupes de TD [est affichée ici](CompositionGroupes17)
-* [Formulaire de Choix des Options du Semestre 4](https://docs.google.com/forms/d/e/1FAIpQLSfrAUM-VLsNmFQ4L3QDwKAp5vCx_2OcC9Zv8eGGq6sb2nJ18Q/viewform?c=0&w=1&usp=mail_form_link). Date limite: mardi 16/01/18 a minuit.
-* Formulaire obligatoire à remplir par tous les étudiants: [Fiche Pédagogique du Semestre 4](https://docs.google.com/forms/d/e/1FAIpQLScQCX_yMScOcq955w1YQvBLDDlzuiN4i-58eFDO_JBBvHh22w/viewform?c=0&w=1&usp=mail_form_link)
+* Formulaire de Choix des Options du Semestre 4 (desactivé). Date limite: mardi 16/01/18 a minuit.
+* Formulaire obligatoire à remplir par tous les étudiants (desactivé). 
 * [Emploi du temps du second semestre](http://deptinfo.unice.fr/~dalle/L2I/EDT/2017/S4/EDT_L2I_S4_2017.pdf)
 * Option Prog Web Avancée (A. Tettamanzi) : début des cours la semaine du 22/01
 * Réunion d'information, choix des options: lundi 15/01 a 9h45. Salle: Amphi de Maths
