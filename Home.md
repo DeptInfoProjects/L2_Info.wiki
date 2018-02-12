@@ -5,6 +5,10 @@ Page maintenue par [Olivier DALLE](mailto:Olivier.DALLE@unice.fr) ([Son site Wik
 NB: Cette page s'affiche de facon plus conviviale en utilisant ce [_userscript_](https://github.com/Mottie/GitHub-userscripts/wiki/GitHub-toggle-wiki-sidebar) qui installe un bouton pour cacher la barre latérale. (Cette [page](https://github.com/OpenUserJs/OpenUserJS.org/wiki/Userscript-beginners-HOWTO) explique comment installer un _userscript_ sur votre navigateur).
 
 # Dernières nouvelles
+* Algorithmique:
+   1. Le CC d'algo1 a lieu le mercredi 21 Février de 11h30 à 13h amphi BIO
+   Présence obligatoire- Documents papiers autorisés ( MAIS téléphone portable, Ordis, ... NON AUTORISÉS)
+   2. Les séances de soutien vont être fixées au début du cours du mercredi 14 Février
 * Nouvelle version de l'[Emploi du temps du second semestre](https://linfo.olivier-dalle.fr/uploads/Main/EDT_L2I_S4_2017_V7.pdf) : changement de salle de TD de Probabilités le lundi apres-midi
 * Nouvelle version de l'[Emploi du temps du second semestre](https://linfo.olivier-dalle.fr/uploads/Main/EDT_L2I_S4_2017_V7.pdf) : inversion des horaires de TD d'Algo le mercredi.
 * M. Tettamanzi est obligé de repousser une nouvelle fois le **début** de son option Prog Web Avancée: **jeudi 01/02/2017**
