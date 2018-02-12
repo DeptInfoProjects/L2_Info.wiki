@@ -91,7 +91,7 @@ Informations Supplémentaires concernant les options:
 
 ## Second semestre
 
-* [Version 5 du 09/01 (PDF)](http://deptinfo.unice.fr/~dalle/L2I/EDT/2017/S4/EDT_L2I_S4_2017.pdf)
+* [Version 7 du 12/02 (PDF)](https://linfo.olivier-dalle.fr/uploads/Main/EDT_L2I_S4_2017_V7.pdf)
 
 # Composition des groupes
 
