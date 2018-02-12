@@ -5,8 +5,8 @@ Page maintenue par [Olivier DALLE](mailto:Olivier.DALLE@unice.fr) ([Son site Wik
 NB: Cette page s'affiche de facon plus conviviale en utilisant ce [_userscript_](https://github.com/Mottie/GitHub-userscripts/wiki/GitHub-toggle-wiki-sidebar) qui installe un bouton pour cacher la barre latérale. (Cette [page](https://github.com/OpenUserJs/OpenUserJS.org/wiki/Userscript-beginners-HOWTO) explique comment installer un _userscript_ sur votre navigateur).
 
 # Dernières nouvelles
-* Nouvelle version de l'[Emploi du temps du second semestre](https://linfo.olivier-dalle.fr/uploads/Main/EDT_L2I_S4_2017_V7.pdf) : changement de salle de TD de Stats le lundi apres-midi
-* Nouvelle version de l'[Emploi du temps du second semestre](http://deptinfo.unice.fr/~dalle/L2I/EDT/2017/S4/EDT_L2I_S4_2017.pdf) : inversion des horaires de TD d'Algo le mercredi.
+* Nouvelle version de l'[Emploi du temps du second semestre](https://linfo.olivier-dalle.fr/uploads/Main/EDT_L2I_S4_2017_V7.pdf) : changement de salle de TD de Probabilités le lundi apres-midi
+* Nouvelle version de l'[Emploi du temps du second semestre](https://linfo.olivier-dalle.fr/uploads/Main/EDT_L2I_S4_2017_V7.pdf) : inversion des horaires de TD d'Algo le mercredi.
 * M. Tettamanzi est obligé de repousser une nouvelle fois le **début** de son option Prog Web Avancée: **jeudi 01/02/2017**
 * La composition des groupes d'Option [est affichée ici](CompositionGroupes17). Tous les choix prioritaires ont été satisfait!
 * La composition provisoire des groupes de TP [est affichée ici](CompositionGroupes17)
