@@ -5,6 +5,7 @@ Page maintenue par [Olivier DALLE](mailto:Olivier.DALLE@unice.fr) ([Son site Wik
 NB: Cette page s'affiche de facon plus conviviale en utilisant ce [_userscript_](https://github.com/Mottie/GitHub-userscripts/wiki/GitHub-toggle-wiki-sidebar) qui installe un bouton pour cacher la barre latérale. (Cette [page](https://github.com/OpenUserJs/OpenUserJS.org/wiki/Userscript-beginners-HOWTO) explique comment installer un _userscript_ sur votre navigateur).
 
 # Dernières nouvelles
+* Anglais: Absence M. Jean, chargé du TD d'Anglais de 8h00 a 9h30, vendredi 6 avril.
 * Algorithmique: l'epreuve terminale de session1 aura lieu le 18 avril de 11h30 a 13h00 en amphi de Géologie.
 * Algorithmique:
    1. Le CC d'algo1 a lieu le mercredi 21 Février de 11h30 à 13h amphi BIO
