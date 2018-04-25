@@ -17,6 +17,7 @@ De la part de Ruth Kitchen, Enseignante d'anglais du groupe de TD du vendredi 9h
 > Ruth
 
 # Dernières nouvelles
+* Projet Scientifique: la boite de depot pour le rapport vient d'etre créée sur jalon. 
 * Algorithmique: Changement amphi: l'epreuve terminale de session1 aura lieu le 18 avril de 11h30 a 13h00 en amphi de BIOLOGIE.
 * Algorithmique: Soutien
    * Groupe MI: Lundi (16/04/18) 16h -17h30, salle:  301 PV
