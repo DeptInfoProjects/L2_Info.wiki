@@ -4,17 +4,8 @@ Page maintenue par [Olivier DALLE](mailto:Olivier.DALLE@unice.fr) ([Son site Wik
 
 NB: Cette page s'affiche de facon plus conviviale en utilisant ce [_userscript_](https://github.com/Mottie/GitHub-userscripts/wiki/GitHub-toggle-wiki-sidebar) qui installe un bouton pour cacher la barre latérale. (Cette [page](https://github.com/OpenUserJs/OpenUserJS.org/wiki/Userscript-beginners-HOWTO) explique comment installer un _userscript_ sur votre navigateur).
 
-# Message Important
-
-De la part de Ruth Kitchen, Enseignante d'anglais du groupe de TD du vendredi 9h45 (seul ce groupe est concerné):
-
-> Chers étudiants, je suis vraiment désolée, en déménageant, j’ai perdu les corrigés de vos examens partiels d’anglais du mois de mars. Je vous présente mes excuses pour cette erreur. J’en suis navrée. 
-> En conséquence, malheureusement, il faut repasser l’examen. Nous avons programmé l’épreuve pour vendredi 18 mai dans la salle CA à 9h00.
-> (Pour quelques uns de vous qui ne pouvaient pas assister à l’examen partiel en mars, ce sera l’opportunité de rattraper la note qui aurait été manquante. Pour les autres, ce sera l’occasion de faire encore mieux que vous avez fait en mars!)
-> L’examen aura exactement le même format de celui de mars mais il aura un autre thème. 
-> Je vous remercie pour votre compréhension.
-> Bien cordialement,
-> Ruth
+# Message de la part de M. Kounalis
+> CONSULTATION DES COPIES D'ALGO le mardi 5 juin à 9h-10h Lieu Dept. d'info
 
 # Dernières nouvelles
 * Projet Scientifique: la boite de depot pour le rapport vient d'etre créée sur jalon. 
