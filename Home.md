@@ -4,8 +4,12 @@ Page maintenue par [Olivier DALLE](mailto:Olivier.DALLE@unice.fr) ([Son site Wik
 
 NB: Cette page s'affiche de facon plus conviviale en utilisant ce [_userscript_](https://github.com/Mottie/GitHub-userscripts/wiki/GitHub-toggle-wiki-sidebar) qui installe un bouton pour cacher la barre latérale. (Cette [page](https://github.com/OpenUserJs/OpenUserJS.org/wiki/Userscript-beginners-HOWTO) explique comment installer un _userscript_ sur votre navigateur).
 
-# Message de la part de M. Kounalis
-> CONSULTATION DES COPIES D'ALGO le mardi 5 juin à 9h-10h Lieu Dept. d'info
+# Resultats 1ere session
+* Affichage : mercredi 6 juin a midi.
+
+# Consultations des copies
+* Systemes d'exploitation et Simulation (DEVS) : mercredi 6 juin, 15h00 au dept informatique (bureau 9, 1er etg). (Prevenir par mail si porte fermee.)
+* ALGO le mardi 5 juin à 9h-10h Lieu Dept. d'info
 
 # Dernières nouvelles
 * Projet Scientifique: la boite de depot pour le rapport vient d'etre créée sur jalon. 
