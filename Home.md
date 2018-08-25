@@ -11,41 +11,6 @@ Avis aux étudiants: cette page est mise à jour très régulièrement, il est d
 ATTENTION: il sera demandé aux étudiants de remplir quelques formalités avant cette réunion (formulaires, choix d'options, etc). Merci de surveiller le contenu de cette page tous les jours à partir de début septembre...
 
 
-# Resultats 1ere session 2017-2018
-* Affichage : mercredi 6 juin apres-midi.
-
-# Consultations des copies
-* Systemes d'exploitation et Simulation (DEVS) : mercredi 6 juin, 15h00 au dept informatique (bureau 9, 1er etg). (Prevenir par mail si porte fermee.)
-* ALGO le mardi 5 juin à 9h-10h Lieu Dept. d'info
-
-# Dernières nouvelles
-* Projet Scientifique: la boite de depot pour le rapport vient d'etre créée sur jalon. 
-* Algorithmique: Changement amphi: l'epreuve terminale de session1 aura lieu le 18 avril de 11h30 a 13h00 en amphi de BIOLOGIE.
-* Algorithmique: Soutien
-   * Groupe MI: Lundi (16/04/18) 16h -17h30, salle:  301 PV
-   * Groupe A: Lundi (16/04/18) 17h45 -19h15, salle: 301 PV
-   * Groupe B: Mardi (17/04/18) 16h  -17h30 salle: 301 PV
-   * Groupe C: Mardi (17/04/18) 17h45 - 19h45, salle: 301 PV
-* Anglais: Absence M. Jean, chargé du TD d'Anglais de 8h00 a 9h30, vendredi 6 avril.
-* Algorithmique:
-   1. Le CC d'algo1 a lieu le mercredi 21 Février de 11h30 à 13h amphi BIO
-   Présence obligatoire- Documents papiers autorisés ( MAIS téléphone portable, Ordis, ... NON AUTORISÉS)
-   2. Les séances de soutien vont être fixées au début du cours du mercredi 14 Février
-* Nouvelle version de l'[Emploi du temps du second semestre](https://linfo.olivier-dalle.fr/uploads/Main/EDT_L2I_S4_2017_V7.pdf) : changement de salle de TD de Probabilités le lundi apres-midi
-* Nouvelle version de l'[Emploi du temps du second semestre](https://linfo.olivier-dalle.fr/uploads/Main/EDT_L2I_S4_2017_V7.pdf) : inversion des horaires de TD d'Algo le mercredi.
-* M. Tettamanzi est obligé de repousser une nouvelle fois le **début** de son option Prog Web Avancée: **jeudi 01/02/2017**
-* La composition des groupes d'Option [est affichée ici](CompositionGroupes17). Tous les choix prioritaires ont été satisfait!
-* La composition provisoire des groupes de TP [est affichée ici](CompositionGroupes17)
-* Les notes d'UEL du semestre 3 sont affichées sur la porte du RDC du departement informatique. Les étudiants sont priés de venir vérifier leur note et de me faire remonter PAR MAIL leurs éventuelles réclamations.
-* La composition provisoire des groupes de TD [est affichée ici](CompositionGroupes17)
-* Formulaire de Choix des Options du Semestre 4 (desactivé). Date limite: mardi 16/01/18 a minuit.
-* Formulaire obligatoire à remplir par tous les étudiants (desactivé). 
-* [Emploi du temps du second semestre](http://deptinfo.unice.fr/~dalle/L2I/EDT/2017/S4/EDT_L2I_S4_2017.pdf)
-* Option Prog Web Avancée (A. Tettamanzi) : début des cours la semaine du 22/01
-* Réunion d'information, choix des options: lundi 15/01 a 9h45. Salle: Amphi de Maths
-* Reprise des cours du semestre 4: Lundi 15 janvier.
-* Affichage de l'emploi du temps et publication du sondage de choix d'option: à partir du 10 janvier.
-* Début des cours d'anglais : semaine du 29/01
 
 
 # Consignes / A lire d'abord
@@ -59,8 +24,7 @@ ATTENTION: il sera demandé aux étudiants de remplir quelques formalités avant
 
 ## Permanence pédagogique (premier semestre)
 
-Tous les mercredi de 15h00 a 16h00 à mon bureau (Dept. Informatique, sous-amphi Physique, campus Valrose).
-
+TBD...
 
 
 # Programme / Contenus
@@ -83,7 +47,7 @@ Tous les mercredi de 15h00 a 16h00 à mon bureau (Dept. Informatique, sous-amphi
 
 
 Informations Supplémentaires concernant les options:
-1. Prog Fonctionnelle Avancée: Ouverte aux étudiants de L1-MI et L1-Info ayant suivi le cours Scheme ("Introduction à la Prog. Fonctionnelle") en 2016-2017 (ou une année antérieure). 
+1. Prog Fonctionnelle Avancée: Ouverte aux étudiants de L1-MI et L1-Info ayant suivi le cours Scheme ("Introduction à la Prog. Fonctionnelle") en 2017-2018 (ou une année antérieure). 
 2. MAM : Prérequis : impératif d'avoir suivi "Electronique Numérique et Composants en Commutation", préférable d'avoir suivi ASCT.
 
 
@@ -114,18 +78,15 @@ Informations Supplémentaires concernant les options:
 
 ## Premier semestre
 
-* [Version 6 du 13/09 (PDF)](http://deptinfo.unice.fr/~dalle/L2I/EDT/2017/S3/EDT_L2I_S3_2017.pdf)
+* A venir
 
-## Second semestre
-
-* [Version 7 du 12/02 (PDF)](https://linfo.olivier-dalle.fr/uploads/Main/EDT_L2I_S4_2017_V7.pdf)
 
 # Composition des groupes
 
 
 ## Premier semestre
 
-* [Composition des Groupes](CompositionGroupes17)
+* [Composition des Groupes](CompositionGroupes18)
 
 
 
@@ -135,14 +96,7 @@ Informations Supplémentaires concernant les options:
 
 # Infos diverses
 
-* [Copie des transparents de la réunion de rentrée (PDF)](http://deptinfo.unice.fr/~dalle/L2I/COORD/2017/Prerentree_2017-18.pdf )
-
-
-Vous trouverez les informations suivantes en suivant ce lien [[http://unice.fr/faculte-des-sciences/scolarite/inscription-administrative]]
-* Les pré rentrées
-* La permanence de la scolarité pour leur délivrer les cartes étudiantes
-* Le calendrier 2017/2018 de l’UFR Sciences
-* Un plan de valrose
+*
 
 Autres infos:
 
