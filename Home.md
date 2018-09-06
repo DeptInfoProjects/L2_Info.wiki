@@ -6,6 +6,14 @@ NB: Cette page s'affiche de facon plus conviviale en utilisant ce [_userscript_]
 
 # Rentrée 2018-2019
 Avis aux étudiants: cette page est mise à jour très régulièrement, il est de VOTRE responsabilité d'en surveiller le contenu.
+* Debut des enseignements:
+   * APO: 11/09
+   * Calcul Symbolique: 12/09
+   * Statistiques: 17/09
+   * OFI: 18/09
+   * PFA: 10/09 ou 17/09 (A confirmer)
+   * BD: 17/09 (A confirmer) 
+   * Anglais: 28/09
 * [**SONDAGE RENTREE**](https://docs.google.com/forms/d/e/1FAIpQLSdmemkHYbqmUuDB3V_KcJSukKX6NU5QSqCg9t3ssI8phkJ24w/viewform?c=0&w=1&usp=mail_form_link) (a remplir au plus tard le jour de la rentrée, le 6 septembre)
 * Réunion de rentrée : 6 Septembre 2018, 11h00, amphi de chimie.
 ATTENTION: il sera demandé aux étudiants de remplir quelques formalités avant cette réunion (formulaires, choix d'options, etc). Merci de surveiller le contenu de cette page tous les jours à partir de début septembre...
