@@ -6,6 +6,7 @@ NB: Cette page s'affiche de facon plus conviviale en utilisant ce [_userscript_]
 
 # Rentrée 2018-2019
 Avis aux étudiants: cette page est mise à jour très régulièrement, il est de VOTRE responsabilité d'en surveiller le contenu.
+* La derniere version de l'emploi du temps: [Version 6 du 6 septembre](https://github.com/DeptInfoProjects/L2_Info/blob/master/2018-2019/EDT/S3/EDT_L2I_S3_2018.pdf) (à verifier regulièrement)
 * Debut des enseignements:
    * APO: 11/09
    * Calcul Symbolique: 12/09
