@@ -6,6 +6,7 @@ NB: Cette page s'affiche de facon plus conviviale en utilisant ce [_userscript_]
 
 # Rentrée 2018-2019
 Avis aux étudiants: cette page est mise à jour très régulièrement, il est de VOTRE responsabilité d'en surveiller le contenu.
+* [Formulaire de choix des options](https://docs.google.com/forms/d/e/1FAIpQLSeAONo0LHqVlY5TSyvxyvqVsv-eEYDiRmONVmC5dTyzVtLy-g/viewform?c=0&w=1&usp=mail_form_link) : à remplir avant vendredi 7 septembre minuit (passé cette date vous serez affecté d'autorité à une option en fonction des places libres).
 * La derniere version de l'emploi du temps: [Version 6 du 6 septembre](https://github.com/DeptInfoProjects/L2_Info/blob/master/2018-2019/EDT/S3/EDT_L2I_S3_2018_V6.pdf) (à verifier regulièrement)
 * Debut des enseignements:
    * APO: 11/09
