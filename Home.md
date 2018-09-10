@@ -88,7 +88,7 @@ Informations Supplémentaires concernant les options:
 
 ## Premier semestre
 
-* A venir
+* [Version 7 du 10 septembre](https://github.com/DeptInfoProjects/L2_Info/blob/master/2018-2019/EDT/S3/EDT_L2I_S3_2018_V7.pdf) (à verifier regulièrement).
 
 
 # Composition des groupes
