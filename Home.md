@@ -6,8 +6,8 @@ NB: Cette page s'affiche de facon plus conviviale en utilisant ce [_userscript_]
 
 # Rentrée 2018-2019
 Avis aux étudiants: cette page est mise à jour très régulièrement, il est de VOTRE responsabilité d'en surveiller le contenu.
-* [Formulaire de choix des options](https://docs.google.com/forms/d/e/1FAIpQLSeAONo0LHqVlY5TSyvxyvqVsv-eEYDiRmONVmC5dTyzVtLy-g/viewform?c=0&w=1&usp=mail_form_link) : à remplir avant vendredi 7 septembre minuit (passé cette date vous serez affecté d'autorité à une option en fonction des places libres).
-* La derniere version de l'emploi du temps: [Version 6 du 6 septembre](https://github.com/DeptInfoProjects/L2_Info/blob/master/2018-2019/EDT/S3/EDT_L2I_S3_2018_V6.pdf) (à verifier regulièrement)
+* La derniere version de l'emploi du temps: [Version 7 du 10 septembre](https://github.com/DeptInfoProjects/L2_Info/blob/master/2018-2019/EDT/S3/EDT_L2I_S3_2018_V7.pdf) (à verifier regulièrement)
+* Formulaire de choix des options: clos.
 * Debut des enseignements:
    * APO: 11/09
    * Calcul Symbolique: 12/09
@@ -16,7 +16,7 @@ Avis aux étudiants: cette page est mise à jour très régulièrement, il est d
    * PFA: 10/09 ou 17/09 (A confirmer)
    * BD: 17/09 (A confirmer) 
    * Anglais: 28/09
-* [**SONDAGE RENTREE**](https://docs.google.com/forms/d/e/1FAIpQLSdmemkHYbqmUuDB3V_KcJSukKX6NU5QSqCg9t3ssI8phkJ24w/viewform?c=0&w=1&usp=mail_form_link) (a remplir au plus tard le jour de la rentrée, le 6 septembre)
+* **SONDAGE RENTREE** : clos.
 * Réunion de rentrée : 6 Septembre 2018, 11h00, amphi de chimie.
 ATTENTION: il sera demandé aux étudiants de remplir quelques formalités avant cette réunion (formulaires, choix d'options, etc). Merci de surveiller le contenu de cette page tous les jours à partir de début septembre...
 
