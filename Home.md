@@ -4,8 +4,34 @@ Page maintenue par [Olivier DALLE](mailto:Olivier.DALLE@unice.fr) ([Son site Wik
 
 NB: Cette page s'affiche de facon plus conviviale en utilisant ce [_userscript_](https://github.com/Mottie/GitHub-userscripts/wiki/GitHub-toggle-wiki-sidebar) qui installe un bouton pour cacher la barre latérale. (Cette [page](https://github.com/OpenUserJs/OpenUserJS.org/wiki/Userscript-beginners-HOWTO) explique comment installer un _userscript_ sur votre navigateur).
 
+# Changement de composition des groupes
+(A partir du 17/09)
+
+Compte-tenu des effectifs qui sont plus importants que prévus, un groupe de TP supplementaire doit être créé le mercredi après-midi. Ce nouveau groupe sera le résultat d'un dédoublement + recomposition des groupes existants.
+
+En pratique, c'est l'occasion pour les étudiants qui le souhaitent de changer de groupe. 
+Voici la liste des changement possibles:
+1. depuis TD1/TPA/CSYM vers TD2/TPB/CSYM et TP CSYM le mercredi matin avec les MI (6 places)
+1. depuis TD2/TPB/PFA vers TD1/TPB/PFA (5 places)
+1. depuis TD2/TPC/CSYM vers TD2/TPB/CSYM et TP CSYM le mercredi matin avec les MI (5 places)
+
+Attention le nombre de places pour chaque changement est limité, les candidats seront choisis dans l'ordre d'arrivée (premier mail recu). Si le nombre de candidatures est insuffisant, des étudiants seront choisis au hasard.
+
+Les étudiants qui souhaitent l'un des changements précédents sont priés de se manifester **par mail** à olivier dalle **en utilisant leur adresse @etu.unice.fr exclusivement** et en indiquant dans le sujet le numéro du changement (1 ou 2 ou 3 dans la liste ci-dessus) et et n'oubliant pas de signer le mail de leur nom, prénom et numéro étudiant.
+
+Example:
+
+```
+Sujet: Changement 2
+
+Olivier Dalle, TD2/TPB/CSYM
+```
+La nouvelle composition des groupes sera publiée lundi 17/09.
+Merci de faire circuler cette information à toute la promo.
+
 # Rentrée 2018-2019
 Avis aux étudiants: cette page est mise à jour très régulièrement, il est de VOTRE responsabilité d'en surveiller le contenu.
+* La derniere version de l'emploi du temps: [Version 8 du 12 septembre](https://github.com/DeptInfoProjects/L2_Info/blob/master/2018-2019/EDT/S3/EDT_L2I_S3_2018_V8.pdf) (à verifier regulièrement). A noter: dedoublement du groupe de TPB le mercredi. **ATTENTION**: Changement de composition des groupes comme annoncé ci-dessus.
 * La composition des groupes est publiée.
 * La derniere version de l'emploi du temps: [Version 7 du 10 septembre](https://github.com/DeptInfoProjects/L2_Info/blob/master/2018-2019/EDT/S3/EDT_L2I_S3_2018_V7.pdf) (à verifier regulièrement). A noter: passage a deux groupes de l'option Calcul Symbolique et un seul groupe ouvert pour l'option PFA.
 * Formulaire de choix des options: clos.
