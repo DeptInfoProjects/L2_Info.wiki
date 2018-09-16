@@ -31,6 +31,7 @@ Merci de faire circuler cette information à toute la promo.
 
 # Rentrée 2018-2019
 Avis aux étudiants: cette page est mise à jour très régulièrement, il est de VOTRE responsabilité d'en surveiller le contenu.
+* Bases de données: le début des cours est reporté à la semaine du 24/09.
 * Attn: coupure d'eau generale sur le campus Valrose le 30 octobre toute la journee.
 * Le secretariat du dept. informatique (campus Valrose) est fermé du 17 au 21 septembre.
 * La derniere version de l'emploi du temps: [Version 8 du 12 septembre](https://github.com/DeptInfoProjects/L2_Info/blob/master/2018-2019/EDT/S3/EDT_L2I_S3_2018_V8.pdf) (à verifier regulièrement). A noter: dedoublement du groupe de TPB le mercredi. **ATTENTION**: Changement de composition des groupes comme annoncé ci-dessus.
