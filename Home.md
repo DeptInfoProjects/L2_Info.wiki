@@ -7,6 +7,8 @@ NB: Cette page s'affiche de facon plus conviviale en utilisant ce [_userscript_]
 # Changement de composition des groupes
 (A partir du 17/09)
 
+***17/09, 8h00: Mise à jour de la composition des groupes*** 
+
 Compte-tenu des effectifs qui sont plus importants que prévus, un groupe de TP supplementaire doit être créé le mercredi après-midi. Ce nouveau groupe sera le résultat d'un dédoublement + recomposition des groupes existants.
 
 En pratique, c'est l'occasion pour les étudiants qui le souhaitent de changer de groupe. 
