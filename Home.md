@@ -76,7 +76,7 @@ TBD...
 |-------------------|:------------:|:-----------:|:-----------:|:-----------:|:----------:|-------------|------------|
 | [Algo.-prog. objet Python](http://www.i3s.unice.fr/~tettaman/Classes/AlgoProgObjet/)  | 6 | 18h | 18h | 18h | N | A. Tettamanzi [email](mailto:Andrea.TETTAMANZI@unice.fr) | 1 TDN (25%), 1 TPN (25%), 1 CT (50%) |
 | Anglais | 2 |  | 24h | | N | Deborah Bridle [email](mailto:Deborah.BRIDLE@unice.fr) | 1 CT (100%) |
-| [Bases de Données](http://www.i3s.unice.fr/~edemaria/enseignement.html) | 6 | 18h | 9h | 27h | N | E. De Maria [email](mailto:elisabetta.de_maria@inria.fr) | 2 CC (2x 20%), 1 TPN (10 %), 1 Part (10%), 1 CT (40%) |
+| [Bases de Données](http://www.i3s.unice.fr/~edemaria/enseignement.html) | 6 | 18h | 9h | 27h | N | Nicolas Pasquier [email](mailto:nicolas.pasquier@unice.fr) | 2 CC (2x 20%), 1 TPN (10 %), 1 Part (10%), 1 CT (40%) |
 | [Outils Formels pour l'Informatique](http://deptinfo.unice.fr/%7ejulia/OFI/) | 6 | 18h | 36h |  |  N  | Sandrine Julia [email](mailto:Sandrine.Julia@unice.fr) | CC1 (30%), CC2 (20%), CT (50%) |
 | Statistiques | 4 | 18h | 18h | | N | Roland DIEL [email](mailto:Roland.DIEL@unice.fr) | 2 CC (2 x 30%), 1 CT (40%) | 
 | [Calcul Symbolique](http://deptinfo.unice.fr/~bmartin/CS.html) | 4 | 18h | | 18h | O | Bruno Martin [email](mailto:Bruno.Martin@unice.fr) | 1 CC (33%), 1 CT (33%), 1 part (33%) |
