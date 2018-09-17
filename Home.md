@@ -27,8 +27,8 @@ Avis aux étudiants: cette page est mise à jour très régulièrement, il est d
    * Calcul Symbolique: 12/09
    * Statistiques: 17/09
    * OFI: 18/09
-   * PFA: 10/09 ou 17/09 (A confirmer)
-   * BD: 17/09 (A confirmer) 
+   * PFA: 10/09
+   * BD: 24/09
    * Anglais: 28/09
 * **SONDAGE RENTREE** : clos.
 * Réunion de rentrée : 6 Septembre 2018, 11h00, amphi de chimie.
