@@ -15,6 +15,7 @@ Compte-tenu des effectifs qui sont plus importants que prévus, un groupe de TP 
 
 # Rentrée 2018-2019
 Avis aux étudiants: cette page est mise à jour très régulièrement, il est de VOTRE responsabilité d'en surveiller le contenu.
+* Mise-à-jour EDT (Changement salle TD APO mardi apres-midi): [Version 11 du 27 septembre](https://github.com/DeptInfoProjects/L2_Info/blob/master/2018-2019/EDT/S3/EDT_L2I_S3_2018_V11.pdf) 
 * Mise-à-jour EDT: [Version 10 du 26 septembre](https://github.com/DeptInfoProjects/L2_Info/blob/master/2018-2019/EDT/S3/EDT_L2I_S3_2018_V10.pdf) (à verifier regulièrement)
 * Bases de données: le début des cours est reporté à la semaine du 24/09.
 * Attn: coupure d'eau generale sur le campus Valrose le 30 octobre toute la journee.
@@ -103,7 +104,7 @@ Informations Supplémentaires concernant les options:
 
 ## Premier semestre
 
-* [Version 10 du 26 septembre](https://github.com/DeptInfoProjects/L2_Info/blob/master/2018-2019/EDT/S3/EDT_L2I_S3_2018_V10.pdf) (à verifier regulièrement).
+* [Version 11 du 27 septembre](https://github.com/DeptInfoProjects/L2_Info/blob/master/2018-2019/EDT/S3/EDT_L2I_S3_2018_V11.pdf) (à verifier regulièrement).
 
 
 # Composition des groupes
