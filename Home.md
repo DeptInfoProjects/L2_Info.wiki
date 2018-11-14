@@ -15,6 +15,7 @@ Afin de permettre la participation du plus grand nombre, la licence 2 du départ
 
 # Rentrée 2018-2019
 Avis aux étudiants: cette page est mise à jour très régulièrement, il est de VOTRE responsabilité d'en surveiller le contenu.
+* Signaux et Systèmes: les seances de TP des mardi 20/11 et 27/11 auront lieu en salle P519.
 * 08/10/18: Mise à jour de la composition des groupes
 * Mise en place d'un [[WebHook-pour-Discord]]
 * Mise-à-jour EDT (Changement salle TD APO mardi apres-midi): [Version 11 du 27 septembre](https://github.com/DeptInfoProjects/L2_Info/blob/master/2018-2019/EDT/S3/EDT_L2I_S3_2018_V11.pdf) 
