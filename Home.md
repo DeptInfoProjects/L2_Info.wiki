@@ -85,7 +85,7 @@ Informations Supplémentaires concernant les options:
 |-------------------|:------------:|:-----------:|:-----------:|:-----------:|:----------:|-------------|------------|
 | Algorithmique I                   | 4 | 20h | 20h | | N | Emmanuel Kounalis ([email](mailto:kounalis@unice.fr)) | 40% CC, 60% CT |
 | Introduction à la programmation C | 4 | 14h | |26h  | N | Marie Pelleau ([email](mailto:Marie.Pelleau@unice.fr)) | 40% TP, 30% CC, 30% CT |
-| Probabilités pour l'informatique  | 6 | 20h | 40h | | N | Dieter Mitche | 2 x 30% CC, 40% CT |
+| Probabilités pour l'informatique  | 6 | 20h | 40h | | N | Maxime Ingremeau ([email](mailto:Maxime.INGREMEAU@univ-cotedazur.fr))| 2 x 30% CC, 40% CT |
 | [Systèmes d'exploitation](Enseignements.SystemesDExploitation16) | 4 | 18h | 9h | 9h | N | Sid TOUATI ([email](mailto:sid.touati@unice.fr)) | 10% CC (QCM), 40% proj, 50% CT|
 | Projet scientifique informatique  | 4 | 6h |  | 34h | N | Philippe Collard ([email](mailto:Philippe.Collard@unice.fr)) | 30% pre-sout, 40% rapport, 30 sout |
 | Anglais                           | 2 | | 24h | | N | Kristen GUNDERSON [email](mailto:Kristen.GUNDERSON@unice.fr) | 50% CC, 50% CT |
