@@ -88,7 +88,7 @@ Informations Supplémentaires concernant les options:
 | Probabilités pour l'informatique  | 6 | 20h | 40h | | N | Maxime Ingremeau ([email](mailto:Maxime.INGREMEAU@univ-cotedazur.fr))| 2 x 30% CC, 40% CT |
 | [Systèmes d'exploitation](Enseignements.SystemesDExploitation16) | 4 | 18h | 9h | 9h | N | Sid TOUATI ([email](mailto:sid.touati@unice.fr)) | 10% CC (QCM), 40% proj, 50% CT|
 | Projet scientifique informatique  | 4 | 6h |  | 34h | N | Philippe Collard ([email](mailto:Philippe.Collard@unice.fr)) | 30% pre-sout, 40% rapport, 30 sout |
-| Anglais                           | 2 | | 24h | | N | Kristen GUNDERSON [email](mailto:Kristen.GUNDERSON@unice.fr) | 50% CC, 50% CT |
+| Anglais                           | 2 | | 24h | | N | Deborah Bridle [email](mailto:Deborah.BRIDLE@univ-cotedazur.fr) | 50% CC, 50% CT |
 |  Introduction à l'Intelligence Artificielle (option) | 4 | 18h |  | 18h | O | Philippe Collard | 30% CC, 30% proj, 40% CT|
 |  Programmation Web Avancée coté client (option) | 4 | 18h |  | 18h | O | Andréa Tettamanzi [email](mailto:Andrea.TETTAMANZI@unice.fr) | 25% CC, 25% proj, 50% CT|
 |  Simulation et Modèles Discrets (option) | 4 | 18h | | 18h | O | Cyrille MASCART [email](mailto:mascart@i3s.unice.fr) | 2 x 20% TP note, 60% CT |
