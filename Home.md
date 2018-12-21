@@ -4,13 +4,11 @@ Page maintenue par [Olivier DALLE](mailto:Olivier.DALLE@unice.fr) ([Son site Wik
 
 NB: Cette page s'affiche de facon plus conviviale en utilisant ce [_userscript_](https://github.com/Mottie/GitHub-userscripts/wiki/GitHub-toggle-wiki-sidebar) qui installe un bouton pour cacher la barre latérale. (Cette [page](https://github.com/OpenUserJs/OpenUserJS.org/wiki/Userscript-beginners-HOWTO) explique comment installer un _userscript_ sur votre navigateur).
 
-# MESSAGE AUX ENSEIGNANTS D’UEL
+# Rentrée du semestre 4 2028-2019
 
-Le 14 décembre prochain aura lieu un concours de programmation de 14h à 18h. 
-
-http://i3s.unice.fr/master-info/etus/concours/
-
-Afin de permettre la participation du plus grand nombre, la licence 2 du département informatique souhaite que les enseignants d’UE libres dispensent de cours ce jour-là, à titre exceptionnel, les étudiants qui y participeront. Les organisateurs du concours enverront sur demande la liste des étudiants ayant participé au concours comme justificatif d’absence.
+* Réunion de pré-rentrée (avec présentation et choix des options) : mercredi 16 janvier, 10h30, Amphi Info.
+* Début des enseignements : Lundi 21 janvier, 8h30.
+* EDT : patience, il est presque pret!
 
 
 # Rentrée 2018-2019
