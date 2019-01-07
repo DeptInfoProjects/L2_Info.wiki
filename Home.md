@@ -8,7 +8,7 @@ NB: Cette page s'affiche de facon plus conviviale en utilisant ce [_userscript_]
 
 * Réunion de pré-rentrée (avec présentation et choix des options) : mercredi 16 janvier, 10h30, Amphi Info.
 * Début des enseignements : Lundi 21 janvier, 8h30.
-* EDT : patience, il est presque pret!
+* EDT : [Version du 7 janvier 2019 (v8)](https://github.com/DeptInfoProjects/L2_Info/blob/master/2018-2019/EDT/S4/EDT_L2I_S4_2018_V8.pdf) (à verifier regulièrement).
 
 
 # Rentrée 2018-2019
