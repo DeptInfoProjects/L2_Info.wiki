@@ -119,7 +119,7 @@ Informations Supplémentaires concernant les options:
 
 ## Second semestre
 
-
+* [Version 8 du 7 janvier](https://github.com/DeptInfoProjects/L2_Info/blob/master/2018-2019/EDT/S4/EDT_L2I_S4_2018_V8.pdf) (à verifier regulièrement).
 
 # Infos diverses
 
