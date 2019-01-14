@@ -11,7 +11,7 @@ NB: Cette page s'affiche de facon plus conviviale en utilisant ce [_userscript_]
 * EDT : [Version du 11 janvier 2019 (v9)](https://github.com/DeptInfoProjects/L2_Info/blob/master/2018-2019/EDT/S4/EDT_L2I_S4_2018_V9.pdf) (à verifier regulièrement).
 
 
-# Rentrée 2018-2019
+# Rentrée du semestre 3 (2018-2019)
 Avis aux étudiants: cette page est mise à jour très régulièrement, il est de VOTRE responsabilité d'en surveiller le contenu.
 * Signaux et Systèmes: les seances de TP des mardi 20/11 et 27/11 auront lieu en salle P519.
 * 08/10/18: Mise à jour de la composition des groupes
