@@ -16,7 +16,7 @@ Merci de lui adresser directement vos questions.
 * [Sondage à remplir pour le choix des groupes](https://docs.google.com/forms/d/e/1FAIpQLSeFv5ujjvJcaqABsKeR9qk_rnfC3zEgfSD6-ghrjKlG1FuhXw/viewform?vc=0&c=0&w=1)
 * Réunion de pré-rentrée (avec présentation et choix des options) : mercredi 16 janvier, 10h30, Amphi Info.
 * Début des enseignements : Lundi 21 janvier, 8h30.
-* EDT : [Version du 11 janvier 2019 (v9)](https://github.com/DeptInfoProjects/L2_Info/blob/master/2018-2019/EDT/S4/EDT_L2I_S4_2018_V9.pdf) (à verifier regulièrement).
+* EDT : [Version du 15 janvier 2019 (v10)](https://github.com/DeptInfoProjects/L2_Info/blob/master/2018-2019/EDT/S4/EDT_L2I_S4_2018_V10.pdf) (à verifier regulièrement).
 * Concernant les étudiants intéressés par la filière MIAGE l'année prochaine, nous vous communiquerons prochainement la démarche à suivre pour déposer votre candidature.
 
 
@@ -129,7 +129,7 @@ Informations Supplémentaires concernant les options:
 
 ## Second semestre
 
-* [Version 9 du 11 janvier](https://github.com/DeptInfoProjects/L2_Info/blob/master/2018-2019/EDT/S4/EDT_L2I_S4_2018_V9.pdf) (à verifier regulièrement).
+* [Version 10 du 15 janvier](https://github.com/DeptInfoProjects/L2_Info/blob/master/2018-2019/EDT/S4/EDT_L2I_S4_2018_V10.pdf) (à verifier regulièrement).
 
 # Infos diverses
 
