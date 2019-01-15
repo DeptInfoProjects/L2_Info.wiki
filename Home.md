@@ -4,6 +4,13 @@ Page maintenue par [Olivier DALLE](mailto:Olivier.DALLE@unice.fr) ([Son site Wik
 
 NB: Cette page s'affiche de facon plus conviviale en utilisant ce [_userscript_](https://github.com/Mottie/GitHub-userscripts/wiki/GitHub-toggle-wiki-sidebar) qui installe un bouton pour cacher la barre latérale. (Cette [page](https://github.com/OpenUserJs/OpenUserJS.org/wiki/Userscript-beginners-HOWTO) explique comment installer un _userscript_ sur votre navigateur).
 
+# Changement de Coordinateur
+
+A partir du début du semestre 4, c'est M. Sid Touati qui assurera la coordination de la L2 Informatique.
+
+Merci de lui adresser directement vos questions.
+
+
 # Rentrée du semestre 4 (2018-2019)
 
 * [Sondage à remplir pour le choix des groupes](https://docs.google.com/forms/d/e/1FAIpQLSeFv5ujjvJcaqABsKeR9qk_rnfC3zEgfSD6-ghrjKlG1FuhXw/viewform?vc=0&c=0&w=1)
