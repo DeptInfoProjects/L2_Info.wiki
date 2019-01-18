@@ -19,6 +19,11 @@ A partir du début du semestre 4, c'est M. Sid Touati qui assurera la coordinati
 
 <!--
 
+# Composition des groupes de TD et TP: semestre pair (S4)
+
+* Liste des groupes de TD et TP du S4 (2018-2019):[Liste groupes](https://docs.google.com/spreadsheets/d/10YzTHF_edaLRZGzdtt83SDs7HLQ9RixIetdpPJjkKys/edit?usp=sharing)
+
+
 # Rentrée du semestre 3 (2018-2019)
 Avis aux étudiants: cette page est mise à jour très régulièrement, il est de VOTRE responsabilité d'en surveiller le contenu.
 * Signaux et Systèmes: les seances de TP des mardi 20/11 et 27/11 auront lieu en salle P519.
@@ -107,9 +112,6 @@ Informations Supplémentaires concernant les options:
 * [Version 11 du 27 septembre](https://github.com/DeptInfoProjects/L2_Info/blob/master/2018-2019/EDT/S3/EDT_L2I_S3_2018_V11.pdf) (à verifier regulièrement).
 -->
 
-# Composition des groupes de TD et TP: semestre pair (S4)
-
-* Liste des groupes de TD et TP du S4 (2018-2019):[Liste groupes](https://docs.google.com/spreadsheets/d/10YzTHF_edaLRZGzdtt83SDs7HLQ9RixIetdpPJjkKys/edit?usp=sharing)
 
 # Infos diverses
 
