@@ -55,12 +55,7 @@ ATTENTION: il sera demandé aux étudiants de remplir quelques formalités avant
 ## Contact par email
 
 * Pour me contacter, les etudiants doivent **Impérativement** utiliser leur compte mail à l'université.
-* Adresse à utiliser pour me joindre: *impérativement mon adresse @unice.fr* (de la forme Prenom.NOM@unice.fr)
-
-
-## Permanence pédagogique (premier semestre)
-
-TBD...
+* Adresse à utiliser pour me joindre: *impérativement mon adresse @unice.fr* (de la forme Prenom.NOM@unice.fr) ou *@univ-cotedazur.fr*
 
 
 # Programme / Contenus
@@ -119,22 +114,11 @@ Informations Supplémentaires concernant les options:
 
 # Composition des groupes de TD et TP
 
-
-## Semestre impair (S3)
-
-* [Composition des Groupes](CompositionGroupes18)
-
-
-
 ## Semestre pair (S4)
 
 * Liste des groupes de TD et TP du S4 (2018-2019):[Liste groupes](https://docs.google.com/spreadsheets/d/10YzTHF_edaLRZGzdtt83SDs7HLQ9RixIetdpPJjkKys/edit?usp=sharing)
 
 # Infos diverses
-
-*
-
-Autres infos:
 
 * Le réglement de l'UFR Sciences concernant les modalités de contrôle des connaissances est disponible [sur cette page](http://unice.fr/faculte-des-sciences/scolarite/controle-des-connaissances)
 
