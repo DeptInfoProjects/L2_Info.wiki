@@ -20,7 +20,7 @@ A partir du début du semestre 4, c'est M. Sid Touati qui assurera la coordinati
 
 # Composition des groupes de TD et TP: semestre pair (S4)
 
-* Liste des groupes de TD et TP du S4 (2018-2019):[Liste groupes](https://docs.google.com/spreadsheets/d/10YzTHF_edaLRZGzdtt83SDs7HLQ9RixIetdpPJjkKys/edit?usp=sharing)
+* [Liste groupes de TD/TP du S4 de la L2 informatique (2018-2019)](https://docs.google.com/spreadsheets/d/10YzTHF_edaLRZGzdtt83SDs7HLQ9RixIetdpPJjkKys/edit?usp=sharing)
 
 <!-- # Rentrée du semestre 3 (2018-2019)
 Avis aux étudiants: cette page est mise à jour très régulièrement, il est de VOTRE responsabilité d'en surveiller le contenu.
