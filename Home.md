@@ -13,7 +13,7 @@ Merci de lui adresser directement vos questions.
 
 # Rentrée du semestre 4 (2018-2019)
 
-* [Liste des groupes de TD et TP du S4 (2018-2019):](Liste groupes) (https://docs.google.com/spreadsheets/d/10YzTHF_edaLRZGzdtt83SDs7HLQ9RixIetdpPJjkKys/edit?usp=sharing)
+* Liste des groupes de TD et TP du S4 (2018-2019):[Liste groupes](https://docs.google.com/spreadsheets/d/10YzTHF_edaLRZGzdtt83SDs7HLQ9RixIetdpPJjkKys/edit?usp=sharing)
 * Réunion de pré-rentrée (avec présentation et choix des options) : mercredi 16 janvier, 10h30, Amphi Info.
 * Début des enseignements : Lundi 21 janvier, 8h30.
 * EDT : [Version du 15 janvier 2019 (v10)](https://github.com/DeptInfoProjects/L2_Info/blob/master/2018-2019/EDT/S4/EDT_L2I_S4_2018_V10.pdf) (à verifier regulièrement).
