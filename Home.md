@@ -5,11 +5,9 @@
 NB: Cette page s'affiche de facon plus conviviale en utilisant ce [_userscript_](https://github.com/Mottie/GitHub-userscripts/wiki/GitHub-toggle-wiki-sidebar) qui installe un bouton pour cacher la barre latérale. (Cette [page](https://github.com/OpenUserJs/OpenUserJS.org/wiki/Userscript-beginners-HOWTO) explique comment installer un _userscript_ sur votre navigateur).
 -->
 
-# Changement de Coordinateur
+# Changement de responsable de L2 informatique (janvier 2019)
 
 A partir du début du semestre 4, c'est M. Sid Touati qui assurera la coordination de la L2 Informatique.
-
-Merci de lui adresser directement vos questions.
 
 
 # Rentrée du semestre 4 (2018-2019)
