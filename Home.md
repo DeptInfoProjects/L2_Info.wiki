@@ -19,7 +19,7 @@ Merci de lui adresser directement vos questions.
 * EDT : [Version du 15 janvier 2019 (v10)](https://github.com/DeptInfoProjects/L2_Info/blob/master/2018-2019/EDT/S4/EDT_L2I_S4_2018_V10.pdf) (à verifier regulièrement).
 * Concernant les étudiants intéressés par la filière MIAGE l'année prochaine, nous vous communiquerons prochainement la démarche à suivre pour déposer votre candidature.
 
-
+<!--
 
 # Rentrée du semestre 3 (2018-2019)
 Avis aux étudiants: cette page est mise à jour très régulièrement, il est de VOTRE responsabilité d'en surveiller le contenu.
@@ -47,13 +47,11 @@ Avis aux étudiants: cette page est mise à jour très régulièrement, il est d
 * Réunion de rentrée : 6 Septembre 2018, 11h00, amphi de chimie.
 ATTENTION: il sera demandé aux étudiants de remplir quelques formalités avant cette réunion (formulaires, choix d'options, etc). Merci de surveiller le contenu de cette page tous les jours à partir de début septembre...
 
+-->
 
 
 
-# Consignes / A lire d'abord
-
-
-## Contact par email
+# Contact par email
 
 * Pour me contacter, les etudiants doivent **Impérativement** utiliser leur compte mail à l'université.
 * Adresse à utiliser pour me joindre: *impérativement mon adresse @unice.fr* (de la forme Prenom.NOM@unice.fr) ou *@univ-cotedazur.fr*
