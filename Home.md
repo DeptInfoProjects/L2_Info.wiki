@@ -17,14 +17,12 @@ A partir du début du semestre 4, c'est M. Sid Touati qui assurera la coordinati
 * EDT : [Version du 15 janvier 2019 (v10)](https://github.com/DeptInfoProjects/L2_Info/blob/master/2018-2019/EDT/S4/EDT_L2I_S4_2018_V10.pdf) (à verifier regulièrement).
 * Concernant les étudiants intéressés par la filière MIAGE l'année prochaine, nous vous communiquerons prochainement la démarche à suivre pour déposer votre candidature.
 
-<!--
 
 # Composition des groupes de TD et TP: semestre pair (S4)
 
 * Liste des groupes de TD et TP du S4 (2018-2019):[Liste groupes](https://docs.google.com/spreadsheets/d/10YzTHF_edaLRZGzdtt83SDs7HLQ9RixIetdpPJjkKys/edit?usp=sharing)
 
-
-# Rentrée du semestre 3 (2018-2019)
+<!-- # Rentrée du semestre 3 (2018-2019)
 Avis aux étudiants: cette page est mise à jour très régulièrement, il est de VOTRE responsabilité d'en surveiller le contenu.
 * Signaux et Systèmes: les seances de TP des mardi 20/11 et 27/11 auront lieu en salle P519.
 * 08/10/18: Mise à jour de la composition des groupes
