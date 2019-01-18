@@ -97,23 +97,19 @@ Informations Supplémentaires concernant les options:
 
 ## Autres sources d'information:
 * [La page formation sur le site unice](http://unice.fr/formation/formation-initiale)
-* [La page de la première année](http://deptinfo.unice.fr/~stouati/L1I/)
-* [La page de coordination de la L2 info avant 2014](http://www.i3s.unice.fr/~tettaman/Classes/L2I/index.html)
 * [La page de la 3e année de licence informatique](http://deptinfo.unice.fr/L3I/)
 
 
 
 
 # Agenda / Emploi du temps
-
+<!-- 
 ## Premier semestre
 
 * [Version 11 du 27 septembre](https://github.com/DeptInfoProjects/L2_Info/blob/master/2018-2019/EDT/S3/EDT_L2I_S3_2018_V11.pdf) (à verifier regulièrement).
+-->
 
-
-# Composition des groupes de TD et TP
-
-## Semestre pair (S4)
+# Composition des groupes de TD et TP: semestre pair (S4)
 
 * Liste des groupes de TD et TP du S4 (2018-2019):[Liste groupes](https://docs.google.com/spreadsheets/d/10YzTHF_edaLRZGzdtt83SDs7HLQ9RixIetdpPJjkKys/edit?usp=sharing)
 
