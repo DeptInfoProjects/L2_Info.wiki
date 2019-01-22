@@ -93,7 +93,7 @@ Informations Supplémentaires concernant les options:
 | Anglais                           | 2 | | 24h | | N | Deborah Bridle [email](mailto:Deborah.BRIDLE@univ-cotedazur.fr) | 50% CC, 50% CT |
 |  Introduction à l'Intelligence Artificielle (option) | 4 | 18h |  | 18h | O | Philippe Collard | 30% CC, 30% proj, 40% CT|
 |  Programmation Web Avancée coté client (option) | 4 | 18h |  | 18h | O | Andréa Tettamanzi [email](mailto:Andrea.TETTAMANZI@unice.fr) | 25% CC, 25% proj, 50% CT|
-|  Simulation et Modèles Discrets (option) | 4 | 18h | | 18h | O | Enrico Formenti [email](mailto:enrico.formenti@unice.fr) | 2 x 20% TP note, 60% CT |
+|  Simulation et Modèles Discrets (option) | 4 | 18h | | 18h | O | Cyrille  Mascart [email](mailto:mascart@i3s.unice.fr) | 2 x 20% TP note, 60% CT |
 
 
 ## Autres sources d'information:
