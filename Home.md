@@ -73,8 +73,10 @@ ATTENTION: il sera demandé aux étudiants de remplir quelques formalités avant
 | [Calcul Symbolique](http://deptinfo.unice.fr/~bmartin/CS.html) | 4 | 18h | | 18h | O | Bruno Martin [email](mailto:Bruno.Martin@unice.fr) | 1 CC (33%), 1 CT (33%), 1 part (33%) |
 | [Prog. Fonctionnelle Avancée](http://deptinfo.unice.fr/%7Eroy/PF2/pf2.html) (1) | 4 | 18h | | 18h | O | Etienne Lozes [email](mailto:etienne.lozes@unice.fr) | 1 proj (50%), 1 CT (50%) |
 | [Signaux et Systèmes](http://nice.auto.free.fr/L2-SignauxSystemes.html) | 4 | 18h | | 18h | O | Jean-Pierre Folcher [ email](mailto:Jean-Pierre.FOLCHER@unice.fr ) | 1 CT (100%)  |
-| Mémoire et Architecture des Processeurs (MAM) (3) | 4 | 18h | 18h | | O | Francois Verdier [email](mailto:francois.verdier@unice.fr) |   |
 
+<!-- 
+| Mémoire et Architecture des Processeurs (MAM) (3) | 4 | 18h | 18h | | O | Francois Verdier [email](mailto:francois.verdier@unice.fr) |   |
+-->
 
 
 Informations Supplémentaires concernant les options:
