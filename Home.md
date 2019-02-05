@@ -11,7 +11,10 @@ A partir du début du semestre 4, c'est M. Sid Touati qui assurera la coordinati
 
 
 # Rentrée du semestre 4 (2018-2019)
-
+* Echange de créneau entre C et PSI le 12/02:
+** Mardi 05/02 - PSI : Gnuplot (O. Dalle)
+** Mardi 12/02 - C - (M. Pelleau)
+** Mardi 26/02 - PSI : R (A. Malapert)
 * Réunion de pré-rentrée (avec présentation et choix des options) : mercredi 16 janvier, 10h30, Amphi Info.
 * Début des enseignements : Lundi 21 janvier, 8h30.
 * EDT : [Version du 15 janvier 2019 (v10)](https://github.com/DeptInfoProjects/L2_Info/blob/master/2018-2019/EDT/S4/EDT_L2I_S4_2018_V10.pdf) (à verifier regulièrement).
