@@ -11,7 +11,7 @@ A partir du début du semestre 4, c'est M. Sid Touati qui assurera la coordinati
 
 
 # Rentrée du semestre 4 (2018-2019)
-* Echange de créneau entre C et PSI le 12/02:
+* Echange de créneau de cours entre C et PSI le 12/02:
    * Mardi 05/02 - PSI : Gnuplot (O. Dalle)
    * Mardi 12/02 - C - (M. Pelleau)
    * Mardi 26/02 - PSI : R (A. Malapert)
