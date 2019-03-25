@@ -59,10 +59,6 @@ Avis aux étudiants: cette page est mise à jour très régulièrement, il est d
 -->
 
 
-Informations Supplémentaires concernant les options:
-1. Prog Fonctionnelle Avancée: Ouverte aux étudiants de L1-MI et L1-Info ayant suivi le cours Scheme ("Introduction à la Prog. Fonctionnelle") en 2017-2018 (ou une année antérieure). 
-2. MAM : Prérequis : impératif d'avoir suivi "Electronique Numérique et Composants en Commutation", préférable d'avoir suivi ASCT.
-
 
 ## Unités d'enseignement du Semestre 4
 |      Matiere      |      ECTS    |      C      |      TD     |     TP      |     Opt    |     Resp    |    Eval    | 
