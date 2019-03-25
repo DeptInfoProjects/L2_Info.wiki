@@ -11,15 +11,9 @@ A partir du début du semestre 4, c'est M. Sid Touati qui assurera la coordinati
 
 
 # Rentrée du semestre 4 (2018-2019)
-* Echange de créneau de cours entre C et PSI le 12/02:
-   * Mardi 05/02 - PSI : Gnuplot (O. Dalle)
-   * Mardi 12/02 - C - (M. Pelleau) -- les TPs sont ceux de PSI
-   * Mardi 26/02 - PSI : R (A. Malapert)
-* Réunion de pré-rentrée (avec présentation et choix des options) : mercredi 16 janvier, 10h30, Amphi Info.
-* Début des enseignements : Lundi 21 janvier, 8h30.
-* EDT : [Version du 15 mars 2019 (v10)](https://github.com/DeptInfoProjects/L2_Info/blob/master/2018-2019/EDT/S4/EDT_L2I_S4_2018_V11.pdf) (à verifier regulièrement).
-* Concernant les étudiants intéressés par la filière MIAGE l'année prochaine, nous vous communiquerons prochainement la démarche à suivre pour déposer votre candidature.
 
+* EDT : [Version du 15 mars 2019 (v11)](https://github.com/DeptInfoProjects/L2_Info/blob/master/2018-2019/EDT/S4/EDT_L2I_S4_2018_V11.pdf) (à verifier regulièrement).
+* Concernant les étudiants intéressés par la filière MIAGE l'année prochaine, nous vous communiquerons prochainement la démarche à suivre pour déposer votre candidature.
 
 # Composition des groupes de TD et TP: semestre pair (S4)
 
@@ -38,24 +32,7 @@ Avis aux étudiants: cette page est mise à jour très régulièrement, il est d
 * La derniere version de l'emploi du temps: [Version 8 du 12 septembre](https://github.com/DeptInfoProjects/L2_Info/blob/master/2018-2019/EDT/S3/EDT_L2I_S3_2018_V8.pdf) (à verifier regulièrement). A noter: dedoublement du groupe de TPB le mercredi. **ATTENTION**: Changement de composition des groupes comme annoncé ci-dessus.
 * La composition des groupes est publiée.
 * La derniere version de l'emploi du temps: [Version 7 du 10 septembre](https://github.com/DeptInfoProjects/L2_Info/blob/master/2018-2019/EDT/S3/EDT_L2I_S3_2018_V7.pdf) (à verifier regulièrement). A noter: passage a deux groupes de l'option Calcul Symbolique et un seul groupe ouvert pour l'option PFA.
-* Formulaire de choix des options: clos.
-* Debut des enseignements:
-   * APO: 11/09
-   * Calcul Symbolique: 12/09
-   * Statistiques: 17/09
-   * OFI: 18/09
-   * PFA: 10/09
-   * BD: 24/09
-   * Anglais: 28/09
-* **SONDAGE RENTREE** : clos.
-* Réunion de rentrée : 6 Septembre 2018, 11h00, amphi de chimie.
-ATTENTION: il sera demandé aux étudiants de remplir quelques formalités avant cette réunion (formulaires, choix d'options, etc). Merci de surveiller le contenu de cette page tous les jours à partir de début septembre...
 
--->
-
-
-
-# Contact par email
 
 * Pour me contacter, les etudiants doivent **Impérativement** utiliser leur compte mail à l'université.
 * Adresse à utiliser pour me joindre: *impérativement mon adresse @unice.fr* (de la forme Prenom.NOM@unice.fr) ou *@univ-cotedazur.fr*
