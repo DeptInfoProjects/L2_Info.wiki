@@ -83,16 +83,6 @@ Informations Supplémentaires concernant les options:
 * [La page de la 3e année de licence informatique](http://deptinfo.unice.fr/L3I/)
 
 
-
-
-# Agenda / Emploi du temps
-<!-- 
-## Premier semestre
-
-* [Version 11 du 27 septembre](https://github.com/DeptInfoProjects/L2_Info/blob/master/2018-2019/EDT/S3/EDT_L2I_S3_2018_V11.pdf) (à verifier regulièrement).
--->
-
-
 # Infos diverses
 
 * Le réglement de l'UFR Sciences concernant les modalités de contrôle des connaissances est disponible [sur cette page](http://unice.fr/faculte-des-sciences/scolarite/controle-des-connaissances)
