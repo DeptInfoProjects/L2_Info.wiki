@@ -12,7 +12,7 @@ A partir du début du semestre 4, c'est M. Sid Touati qui assurera la coordinati
 
 # Rentrée du semestre 4 (2018-2019)
 
-* EDT : [Version du 15 mars 2019 (v11)](https://github.com/DeptInfoProjects/L2_Info/blob/master/2018-2019/EDT/S4/EDT_L2I_S4_2018_V11.pdf) (à verifier regulièrement).
+* EDT : [Version du 26 mars 2019 (v12)](https://github.com/DeptInfoProjects/L2_Info/blob/master/2018-2019/EDT/S4/EDT_L2I_S4_2018_V12.pdf) (à verifier regulièrement).
 * Concernant les étudiants intéressés par la filière MIAGE l'année prochaine, nous vous communiquerons prochainement la démarche à suivre pour déposer votre candidature.
 
 # Composition des groupes de TD et TP: semestre pair (S4)
