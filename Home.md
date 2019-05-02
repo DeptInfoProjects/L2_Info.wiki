@@ -64,7 +64,7 @@ Avis aux étudiants: cette page est mise à jour très régulièrement, il est d
 |      Matiere      |      ECTS    |      C      |      TD     |     TP      |     Opt    |     Resp    |    Eval    | 
 |-------------------|:------------:|:-----------:|:-----------:|:-----------:|:----------:|-------------|------------|
 | Algorithmique I                   | 4 | 20h | 20h | | N | Emmanuel Kounalis ([email](mailto:kounalis@unice.fr)) | 40% CC, 60% CT |
-| Jean-Charles Régin | 4 | 14h | |26h  | N | Marie Pelleau ([email](mailto:Marie.Pelleau@unice.fr)) | 40% TP, 30% CC, 30% CT |
+| Programmation C | 4 | 14h | |26h  | N | Jean-Charles Régin ([email](mailto:Jean-Charles.Régin@unice.fr)) | 40% TP, 30% CC, 30% CT |
 | Probabilités pour l'informatique  | 6 | 20h | 40h | | N | Maxime Ingremeau ([email](mailto:Maxime.INGREMEAU@univ-cotedazur.fr))| 2 x 30% CC, 40% CT |
 | Systèmes d'exploitation  | 4 | 18h | 9h | 9h | N | Sid Touati ([email](mailto:sid.touati@unice.fr)) | 10% CC (QCM), 40% proj, 50% CT|
 | Projet scientifique informatique  | 4 | 6h |  | 34h | N | Philippe Collard ([email](mailto:Philippe.Collard@unice.fr)) | 30% pre-sout, 40% rapport, 30 sout |
