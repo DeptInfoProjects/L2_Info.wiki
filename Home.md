@@ -9,4 +9,5 @@ Les étudiants extérieurs à l'université Côte d'Azur qui souhaitent s'inscri
 - "études en France" s'ils sont des étudiants étrangers.
 
 Bien cordialement,
+
 Pr Touati
