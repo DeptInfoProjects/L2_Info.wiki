@@ -1,85 +1,10 @@
-**Welcome to the L2_Info wiki!**
+A partir de la rentrée de septembre 2019, la licence informatique évolue. Il n'y aura plus d'inscription administrative en L2 informatique, mais plutôt dans le portail sciences et technologiques de la faculté des sciences. C'est un tronc commun entre plusieurs sciences, qui inclue l'informatique. L'inscription formelle en licence informatique se fait en 3e année. Avant la 3e année, les étudiants font le tronc commun (enseignement à la carte, choisi par chaque étudiant) pour suivre une spécialisation progressive. 
 
-<!--  Page maintenue par [Olivier DALLE](mailto:Olivier.DALLE@unice.fr) ([Son site Wiki](https://linfo.olivier-dalle.fr/)) 
+Les étudiants intéressés par la licence informatique sont convoqués à l'amphi de pré-rentrée organisé début septembre dans le campus des sciences à Valrose pour comprendre le nouveau fonctionnement de la licence.
 
-NB: Cette page s'affiche de facon plus conviviale en utilisant ce [_userscript_](https://github.com/Mottie/GitHub-userscripts/wiki/GitHub-toggle-wiki-sidebar) qui installe un bouton pour cacher la barre latérale. (Cette [page](https://github.com/OpenUserJs/OpenUserJS.org/wiki/Userscript-beginners-HOWTO) explique comment installer un _userscript_ sur votre navigateur).
--->
+Les étudiants extérieurs à l'université Côte d'Azur qui souhaitent s'inscrire en L2 directement doivent déposer un dossier de candidature via deux sites internet:
+- "e-candidat" s'ils sont déjà français ou résidents en France.
+- "études en France" s'ils sont des étudiants étrangers.
 
-# Changement de responsable de L2 informatique (janvier 2019)
-
-A partir du début du semestre 4, c'est M. Sid Touati qui assurera la coordination de la L2 Informatique.
-
-
-# Rentrée du semestre 4 (2018-2019)
-
-* EDT : [Version du 26 mars 2019 (v12)](https://github.com/DeptInfoProjects/L2_Info/blob/master/2018-2019/EDT/S4/EDT_L2I_S4_2018_V12.pdf) (à verifier regulièrement).
-* Concernant les étudiants intéressés par la filière MIAGE l'année prochaine, nous vous communiquerons prochainement la démarche à suivre pour déposer votre candidature.
-
-# Composition des groupes de TD et TP: semestre pair (S4)
-
-* [Liste groupes de TD/TP du S4 de la L2 informatique (2018-2019)](https://docs.google.com/spreadsheets/d/10YzTHF_edaLRZGzdtt83SDs7HLQ9RixIetdpPJjkKys/edit?usp=sharing)
-
-<!-- # Rentrée du semestre 3 (2018-2019)
-Avis aux étudiants: cette page est mise à jour très régulièrement, il est de VOTRE responsabilité d'en surveiller le contenu.
-* Signaux et Systèmes: les seances de TP des mardi 20/11 et 27/11 auront lieu en salle P519.
-* 08/10/18: Mise à jour de la composition des groupes
-* Mise en place d'un [[WebHook-pour-Discord]]
-* Mise-à-jour EDT (Changement salle TD APO mardi apres-midi): [Version 11 du 27 septembre](https://github.com/DeptInfoProjects/L2_Info/blob/master/2018-2019/EDT/S3/EDT_L2I_S3_2018_V11.pdf) 
-* Mise-à-jour EDT: [Version 10 du 26 septembre](https://github.com/DeptInfoProjects/L2_Info/blob/master/2018-2019/EDT/S3/EDT_L2I_S3_2018_V10.pdf) (à verifier regulièrement)
-* Bases de données: le début des cours est reporté à la semaine du 24/09.
-* Attn: coupure d'eau generale sur le campus Valrose le 30 octobre toute la journee.
-* Le secretariat du dept. informatique (campus Valrose) est fermé du 17 au 21 septembre.
-* La derniere version de l'emploi du temps: [Version 8 du 12 septembre](https://github.com/DeptInfoProjects/L2_Info/blob/master/2018-2019/EDT/S3/EDT_L2I_S3_2018_V8.pdf) (à verifier regulièrement). A noter: dedoublement du groupe de TPB le mercredi. **ATTENTION**: Changement de composition des groupes comme annoncé ci-dessus.
-* La composition des groupes est publiée.
-* La derniere version de l'emploi du temps: [Version 7 du 10 septembre](https://github.com/DeptInfoProjects/L2_Info/blob/master/2018-2019/EDT/S3/EDT_L2I_S3_2018_V7.pdf) (à verifier regulièrement). A noter: passage a deux groupes de l'option Calcul Symbolique et un seul groupe ouvert pour l'option PFA.
-
-
-* Pour me contacter, les etudiants doivent **Impérativement** utiliser leur compte mail à l'université.
-* Adresse à utiliser pour me joindre: *impérativement mon adresse @unice.fr* (de la forme Prenom.NOM@unice.fr) ou *@univ-cotedazur.fr*
-
-
-# Programme / Contenus
-
-## Unités d'enseignement du Semestre 3
-
-
-|      Matiere      |      ECTS    |      C      |      TD     |     TP      |     Opt    |     Resp    |    Eval    | 
-|-------------------|:------------:|:-----------:|:-----------:|:-----------:|:----------:|-------------|------------|
-| [Algo.-prog. objet Python](http://www.i3s.unice.fr/~tettaman/Classes/AlgoProgObjet/)  | 6 | 18h | 18h | 18h | N | A. Tettamanzi [email](mailto:Andrea.TETTAMANZI@unice.fr) | 1 TDN (25%), 1 TPN (25%), 1 CT (50%) |
-| Anglais | 2 |  | 24h | | N | Deborah Bridle [email](mailto:Deborah.BRIDLE@unice.fr) | 1 CT (100%) |
-| [Bases de Données](http://www.i3s.unice.fr/~edemaria/enseignement.html) | 6 | 18h | 9h | 27h | N | Nicolas Pasquier [email](mailto:nicolas.pasquier@unice.fr) | 2 CC (2x 25%), 1 CT (40%) |
-| [Outils Formels pour l'Informatique](http://deptinfo.unice.fr/%7ejulia/OFI/) | 6 | 18h | 36h |  |  N  | Sandrine Julia [email](mailto:Sandrine.Julia@unice.fr) | CC1 (30%), CC2 (20%), CT (50%) |
-| Statistiques | 4 | 18h | 18h | | N | Roland DIEL [email](mailto:Roland.DIEL@unice.fr) | 2 CC (2 x 30%), 1 CT (40%) | 
-| [Calcul Symbolique](http://deptinfo.unice.fr/~bmartin/CS.html) | 4 | 18h | | 18h | O | Bruno Martin [email](mailto:Bruno.Martin@unice.fr) | 1 CC (33%), 1 CT (33%), 1 part (33%) |
-| [Prog. Fonctionnelle Avancée](http://deptinfo.unice.fr/%7Eroy/PF2/pf2.html) (1) | 4 | 18h | | 18h | O | Etienne Lozes [email](mailto:etienne.lozes@unice.fr) | 1 proj (50%), 1 CT (50%) |
-| [Signaux et Systèmes](http://nice.auto.free.fr/L2-SignauxSystemes.html) | 4 | 18h | | 18h | O | Jean-Pierre Folcher [ email](mailto:Jean-Pierre.FOLCHER@unice.fr ) | 1 CT (100%)  |
-
-<!-- 
-| Mémoire et Architecture des Processeurs (MAM) (3) | 4 | 18h | 18h | | O | Francois Verdier [email](mailto:francois.verdier@unice.fr) |   |
--->
-
-
-
-## Unités d'enseignement du Semestre 4
-|      Matiere      |      ECTS    |      C      |      TD     |     TP      |     Opt    |     Resp    |    Eval    | 
-|-------------------|:------------:|:-----------:|:-----------:|:-----------:|:----------:|-------------|------------|
-| Algorithmique I                   | 4 | 20h | 20h | | N | Emmanuel Kounalis ([email](mailto:kounalis@unice.fr)) | 40% CC, 60% CT |
-| Programmation C | 4 | 14h | |26h  | N | Jean-Charles Régin ([email](mailto:Jean-Charles.Régin@unice.fr)) | 40% TP, 30% CC, 30% CT |
-| Probabilités pour l'informatique  | 6 | 20h | 40h | | N | Maxime Ingremeau ([email](mailto:Maxime.INGREMEAU@univ-cotedazur.fr))| 2 x 30% CC, 40% CT |
-| Systèmes d'exploitation  | 4 | 18h | 9h | 9h | N | Sid Touati ([email](mailto:sid.touati@unice.fr)) | 10% CC (QCM), 40% proj, 50% CT|
-| Projet scientifique informatique  | 4 | 6h |  | 34h | N | Philippe Collard ([email](mailto:Philippe.Collard@unice.fr)) | 30% pre-sout, 40% rapport, 30 sout |
-| Anglais                           | 2 | | 24h | | N | Deborah Bridle [email](mailto:Deborah.BRIDLE@univ-cotedazur.fr) | 50% CC, 50% CT |
-|  Introduction à l'Intelligence Artificielle (option) | 4 | 18h |  | 18h | O | Philippe Collard | 30% CC, 30% proj, 40% CT|
-|  Programmation Web Avancée coté client (option) | 4 | 18h |  | 18h | O | Andréa Tettamanzi [email](mailto:Andrea.TETTAMANZI@unice.fr) | 25% CC, 25% proj, 50% CT|
-|  Simulation et Modèles Discrets (option) | 4 | 18h | | 18h | O | Cyrille  Mascart [email](mailto:mascart@i3s.unice.fr) | 2 x 20% TP note, 60% CT |
-
-
-## Autres sources d'information:
-* [La page formation sur le site unice](http://unice.fr/formation/formation-initiale)
-* [La page de la 3e année de licence informatique](http://deptinfo.unice.fr/L3I/)
-
-
-# Infos diverses
-
-* Le réglement de l'UFR Sciences concernant les modalités de contrôle des connaissances est disponible [sur cette page](http://unice.fr/faculte-des-sciences/scolarite/controle-des-connaissances)
-
+Bien cordialement,
+Pr Touati
